@@ -1,18 +1,18 @@
-# InfinityBuilds Converter
+# Diablo 4 Converter
 
 I got tired of finding a D4 build I wanted to try and then having to sit there and remake the whole damn thing in Maxroll. So I made a browser extension lol.
 
-It reads builds from **InfinityBuilds, D2Core, D4Builds, Mobalytics and OP.GG**. You get to see what carries over, what ends up in the notes and what's missing before you save anything to Maxroll.
+It reads builds from **InfinityBuilds, D2Core, D4Builds, Mobalytics and OP.GG**. You get to see what carries over, what ends up in the notes and what's missing before you save anything to Maxroll. You can also prep a D2Core draft and choose English or Simplified Chinese for the build text.
 
 I also wanted to mess with my loot filter without having to open the game. You can do that too. You don't even need a build open.
 
 ## Grab the beta
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.1-beta.2/infinitybuilds-converter-chrome-0.1.1.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.1-beta.2/infinitybuilds-converter-firefox-0.1.1.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.1-beta.2/infinitybuilds-converter-edge-0.1.1.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.1-beta.2)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.2-beta.3/infinitybuilds-converter-chrome-0.1.2.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.2-beta.3/infinitybuilds-converter-firefox-0.1.2.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.2-beta.3/infinitybuilds-converter-edge-0.1.2.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.2-beta.3)
 
 These are desktop extensions.
 
-**Already on the first beta?** Save your filter, then unzip the update into the same folder. Click **Reload** in `chrome://extensions`, `edge://extensions` or `about:debugging#/runtime/this-firefox` for Zen and Firefox. If the temporary add-on's gone, load it again using the steps below. Reopen the filter tab to see the changes.
+**Updating from an earlier beta?** Save your filter, then unzip the update into the same folder. Click **Reload** in `chrome://extensions`, `edge://extensions` or `about:debugging#/runtime/this-firefox` for Zen and Firefox. If the temporary add-on's gone, load it again using the steps below. Reopen the sidebar and any filter tabs. If you used InfinityBuilds Converter, this is the same extension with a new name.
 
 **Chrome or Edge**
 
@@ -29,9 +29,39 @@ Yeah, temporary means you'll have to load it again when you restart the browser.
 
 ## Converting a build
 
-Sign in to Maxroll in the same browser, open the build you want and click the extension. Hit **Convert to Maxroll** and read the report. If it looks good, approve the save. You'll get a link to an unlisted planner. Anyone with that link can view it.
+1. Open a build on **InfinityBuilds, D2Core, D4Builds, Mobalytics or OP.GG** and click **Diablo 4 Converter**. If you see **Allow access**, click it to let the extension read that site.
+2. Pick a **Destination**. Under **Build text**, choose **English** or **简体中文** (Simplified Chinese). This covers the build title, variant names and notes. The planner handles its own menus and item names.
+3. Check the report before approving. Pay particular attention to gear and skill points on builds with a bunch of variants.
 
-Double-check the variants, skill points and gear. Sites change things, sometimes stuff doesn't map, and a build with seven variants is exactly where I'd want to know if something got missed.
+### Saving to Maxroll
+
+Sign in to Maxroll in the same browser. Click **Convert to Maxroll**, check the report, then **Approve and write to Maxroll**. You'll get a link to an unlisted planner. Anyone with that link can view it.
+
+### Sending a draft to D2Core (experimental)
+
+Pick **D2Core draft** and click **Prepare D2Core draft**. Review the report and click **Approve D2Core draft**. That gives you a local draft. You still have to save it yourself.
+
+1. Click **Open D2Core**. Start a blank planner with the same class and season.
+2. Go back to the report tab and click **Fill blank planner**.
+3. Check your gear, skills and variants on D2Core before you save anything there.
+
+I hit a CAPTCHA testing the live planner, so I could only verify the fill on a simulated editor. If the site doesn't load or the extension can't recognize the blank form, use **Copy titles and notes by variant**. **Download draft** saves a JSON backup. I haven't confirmed D2Core can import that file.
+
+### Found the build on YouTube?
+
+Expand the video description. Click **Find builds on this page** if it's there, then **Scan again** if the links loaded late. Pick the build you want. If you see **Open moba.lol/…**, follow it and pick an individual build from the tier list. The extension reads links in the description. It can't pull gear from the video itself.
+
+### Missing a translation?
+
+Open **Review untranslated passages** in the report. Enter the line number, a space and your translation on each line. Keep the numbers from the original, then click **Apply translations**. For example, if line 1 says “Endgame”, enter `1 终局`. Check the preview before saving. Common labels work locally. Longer notes may need your help or the optional Claude setting. I haven't had someone fluent check every Chinese translation.
+
+### 简体中文快速上手
+
+打开配装页面，点击 **Diablo 4 Converter**。在 **Destination** 选择目标平台，在 **Build text** 选择 **简体中文**。这会翻译配装标题、方案名称和说明。装备名称和界面语言由目标平台决定。
+
+- **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看配装。
+- **D2Core（暗黑核）**　选择 **D2Core draft**，点 **Prepare D2Core draft**，核对后点 **Approve D2Core draft**。点 **Open D2Core**，新建同职业、同赛季的空白方案，回到报告页点 **Fill blank planner**。请在暗黑核核对并手动保存。自动填入仍在测试中，若无法使用，可按方案复制标题和说明。JSON 文件仅供本地备份。
+- **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
 
 ## Just want a loot filter?
 
@@ -67,9 +97,9 @@ Use **Reveal hidden** before you export. The editor adds protections for Mythics
 
 ## Permissions and the optional Claude setting
 
-The extension uses tab and site access to find builds, read them and save to Maxroll when you approve. It may ask for access to another site if you want it to look for build links on a guide page. The standalone filter editor works offline.
+The extension uses tab and site access to find builds, read them and save to Maxroll when you approve. Clicking **Fill blank planner** shares your draft with the D2Core page. It may ask for access to another site if you want it to look for build links on a guide page. The standalone filter editor works offline.
 
-You can leave the API key blank. If you add your own Anthropic key, conversions can send build data and guide text to Anthropic **before** you approve a Maxroll save. Those requests can cost money. The key is kept in your browser profile without extra encryption.
+You can leave the API key blank. If you add your own Anthropic key, conversions can send build data and guide text to Anthropic **before** you approve either destination. Those requests can cost money. The key is kept in your browser profile without extra encryption.
 
 ## Found something weird?
 
