@@ -10,11 +10,11 @@ I also wanted to mess with my loot filter without having to open the game. You c
 
 ## Grab the beta
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.4-beta.5/infinitybuilds-converter-chrome-0.1.4.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.4-beta.5/infinitybuilds-converter-firefox-0.1.4.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.4-beta.5/infinitybuilds-converter-edge-0.1.4.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.4-beta.5)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.5-beta.6/infinitybuilds-converter-chrome-0.1.5.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.5-beta.6/infinitybuilds-converter-firefox-0.1.5.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.5-beta.6/infinitybuilds-converter-edge-0.1.5.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.5-beta.6)
 
 For desktop browsers. [See what changed in this update](#patch-notes).
 
-**Updating from an earlier beta?** Save your filter, then unzip the update into the same folder. Click **Reload** in `chrome://extensions`, `edge://extensions` or `about:debugging#/runtime/this-firefox` for Zen and Firefox. If the temporary add-on's gone, load it again using the steps below. Reopen the sidebar and any filter tabs. If you used InfinityBuilds Converter, this is the same extension with a new name.
+**Updating from an earlier beta?** Save your filter and copy any macro draft, then unzip the update into the same folder. Click **Reload** in `chrome://extensions`, `edge://extensions` or `about:debugging#/runtime/this-firefox` for Zen and Firefox. If the temporary add-on's gone, load it again using the steps below. Reopen the sidebar, reports and filter tabs. If you used InfinityBuilds Converter, this is the same extension with a new name.
 
 **Chrome or Edge**
 
@@ -32,7 +32,7 @@ Yeah, temporary means you'll have to load it again when you restart the browser.
 ## Converting a build
 
 1. Open a build on **InfinityBuilds, D2Core, D4Builds, Mobalytics or OP.GG** and click **Diablo 4 Converter**. If you see **Allow access**, click it to let the extension read that site.
-2. Pick a **Destination**. Under **Build text**, choose **English** or **简体中文** (Simplified Chinese). This covers the build title, variant names and notes. The planner handles its own menus and item names.
+2. Pick a **Destination**. Under **Language**, choose **English** or **简体中文** (Simplified Chinese). This covers the build title, variant names and notes. The planner handles its own menus and item names.
 3. Check the report before approving. Pay particular attention to gear and skill points on builds with a bunch of variants.
 
 ### Saving to Maxroll
@@ -72,11 +72,11 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 
 ### 简体中文快速上手
 
-打开配装页面，点击 **Diablo 4 Converter**。在 **Destination** 选择目标平台，在 **Build text** 选择 **简体中文**。这会翻译配装标题、方案名称和说明。装备名称和界面语言由目标平台决定。
+打开配装页面，点击 **Diablo 4 Converter**。在 **Destination** 选择目标平台，在 **Language** 选择 **简体中文**。这会翻译配装标题、方案名称和说明。装备名称和界面语言由目标平台决定。
 
 - **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看配装。
 - **D2Core（暗黑核）**　选择 **D2Core draft**，点 **Prepare D2Core draft**，核对后点 **Approve D2Core draft**。点 **Open D2Core**，新建同职业、同赛季的空白方案，回到报告页点 **Fill blank planner**。请在暗黑核核对并手动保存。自动填入仍在测试中，若无法使用，可按方案复制标题和说明。JSON 文件仅供本地备份。
-- **LightningMod 宏**　打开报告里的 **LightningMod macro generator**，选择配装方案。所有技能默认跳过。选好按键后，检查预览并勾选确认。**Copy Discord link** 复制分享链接，**Copy T4M2 code** 复制导入码。宏不会自动运行。尚未在 LightningMod 中验证导入，请先关闭执行功能并检查条件和按键。
+- **LightningMod 宏**　打开 **LightningMod macro generator**，选择配装方案，点 **Use suggestions** 或手动选择技能。默认用 F3 切换开关，间隔已填好。点 **Edit** 修改血量、敌人或按键条件。**Test these conditions** 只模拟条件，不执行宏。眩晕解控需要手动操作。核对预览并勾选确认后，可复制 Discord 链接或 T4M2 导入码。请关闭执行功能再检查导入结果。使用未经授权的自动化工具可能导致封号。
 - **生成过滤器**　选好配装后，点击 **Build a filter from this gear**，选择配装方案。在 **Build targets** 查看匹配的装备和词缀数量。导入前请展开 **Check before importing**，检查遗漏或尚未在游戏中验证的词缀。
 - **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴配装链接。已在 Maxroll 的配装可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
@@ -121,18 +121,35 @@ You can leave the API key blank. If you add your own Anthropic key, conversions 
 
 ## LightningMod macros
 
-I added this for anyone who wants to share their setup without typing it all out in Discord. It’s optional. You can ignore it and convert builds just like before.
+**Want the quick setup?** Open your build report and expand **LightningMod macro generator**. If you're on **Gear targets**, click **Open macros**. You don’t have to save the build anywhere.
 
-1. Read a build and open **LightningMod macro generator** on the report or in **Gear targets**. You don’t need to save the build to a planner.
-2. Pick a variant. The generator checks that variant’s equipped skills. When it finds rotation advice, it shows the guide’s wording for you to review. If it can’t verify a skill, it leaves it out.
-3. Everything starts on **Skip**. Pick **Hold E** or **F3** for each skill you want. Those are the two key setups I could check against an export. Leave **Wait** empty unless you know the raw value LightningMod expects. Skills on the same key can fire together.
-4. Check the preview and tick **I reviewed these settings**. **Copy Discord link** gives you a short link to paste into chat. **Copy T4M2 code** gives you the import string. Changing variants or settings requires a new review.
+1. Pick your variant. Click **Use suggestions** or click the skills you want. I left the generator optional so opening a report won’t select anything for you.
+2. **F3** toggles the selected rules on and off. I filled in the delays for you. Hit **Edit** on a skill to change its key, delay or conditions. **Clear** deselects your picks. **Reset this skill** restores its suggested settings.
+3. Open **Test these conditions** to try different health levels and nearby enemies. This is a local preview of the conditions. The game still decides whether a skill can actually fire.
+4. Check the preview and tick **I reviewed these settings**. **Copy Discord link** gives you a link anyone can open. **Copy T4M2 code** copies the import string. Changing variants or settings clears your review. Copy the code before closing or reloading the page.
 
-**Got a link?** Open the full link, review the skills and copy the code. You don’t need the extension. Import it in LightningMod’s Macros window with execution off. Each entry is a single cast. The generator leaves conditions empty. Add any resource, buff or enemy checks from your guide yourself. Check the keys and timing before enabling anything. [LightningMod’s macro guide](https://www.d4hud.com/help/enus/topics/Macros.htm)
+**How I picked the defaults**
 
-The link contains the class, variant number, chosen powers, keys and any wait values. Anyone with it can see those choices. The preview generates the code locally. It doesn’t run macros or send your guide notes, build URL or account info. This is an experimental converter link. I’ve checked the data against a real export but haven’t confirmed an import in LightningMod.
+The generator checks what’s actually on the skill bar. It looks for a repeat attack and a protective skill, favoring guide mentions. I left movement, channelled skills and confirmed stun breaks out of the quick picks. If the guide says to save a skill for a particular situation, read that part before you add it. The converter can miss a condition in the guide.
+
+- **Repeat delay** is the shortest time between attempts for one skill. My starting points are 150 ms for repeat attacks, 500 ms for protective skills and most cooldowns, and 1,000 ms for the rest. Clearing the field restores the suggestion. [LightningMod treats the interval separately from the game cooldown](https://www.d4hud.com/help/enus/topics/Macros.htm).
+- **Low health** starts at 50% on supported protective skills. **Enemies nearby** uses distance and total enemy weight. Several enemies can add up to the same weight as one elite. Choose **AND** to require both checks or **OR** for either. Check the exact health comparison in LightningMod after importing.
+- **Toggle V** gives a second key. **Hold E** is optional. **Automatic** requires a condition here and needs no key once execution is enabled. Separate rules can share a key. There’s no promise they’ll fire together or in a particular order.
+- **Stuns** are manual. I couldn't verify a stun trigger in [LightningMod’s condition list](https://www.d4hud.com/help/zhcn/topics/images/Macros_AddCondition.jpg). A low-health rule can spend your escape early. Keep that skill off the list if you want it ready for a stun. Channelled skills only get a click. Guide-specific buff, resource and timing instructions stay in the guide.
+
+**Got a link?** Open it, review the picks and copy the code. You don’t need the extension. It only shares the class, variant number, powers, activation settings, delays and conditions. Guide text, build URLs and account details stay out. Older links still show the original code.
+
+This is a beta. I’ve checked the format against real exports and tested sharing, but haven’t verified an in-app import. Inspect the import in LightningMod with execution off. Nothing runs in the extension or the preview. [Blizzard warns that unauthorized automation can get your account banned](https://us.forums.blizzard.com/en/d4/t/a-notice-regarding-unauthorized-game-modifying-software-in-diablo-iv/102121).
 
 ## Patch notes
+
+### [0.1.5 · Beta 6](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.5-beta.6) · December 15, 2026
+
+- Fixed the report jumping back to the top every two seconds while background checks were running. You can keep the LightningMod generator open, scroll through the rotation and edit your settings without losing your place. Review results still appear under **Show details**.
+- Pick **Use suggestions** for a starting setup based on your equipped skills. F3 toggles the rules and the delays are filled in. Edit any skill to change its settings.
+- Added health and nearby enemy checks, AND/OR combinations and **Test these conditions**. You can try a low-health scenario without running a macro. Stun detection stays manual.
+- New shares include the class and rule settings. Older Discord links keep their original code.
+- Streamlined the sidebar, added elapsed time for slow reads and moved the gear check beside the export buttons. **Open macros** and **Preview drops** take you straight to the section you want.
 
 ### [0.1.4 · Beta 5](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.4-beta.5) · December 15, 2026
 
