@@ -8,9 +8,9 @@ I also wanted to mess with my loot filter without having to open the game. You c
 
 ## Grab the beta
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.2-beta.3/infinitybuilds-converter-chrome-0.1.2.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.2-beta.3/infinitybuilds-converter-firefox-0.1.2.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.2-beta.3/infinitybuilds-converter-edge-0.1.2.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.2-beta.3)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.3-beta.4/infinitybuilds-converter-chrome-0.1.3.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.3-beta.4/infinitybuilds-converter-firefox-0.1.3.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.3-beta.4/infinitybuilds-converter-edge-0.1.3.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.3-beta.4)
 
-These are desktop extensions.
+For desktop browsers. [See what changed in this update](#patch-notes).
 
 **Updating from an earlier beta?** Save your filter, then unzip the update into the same folder. Click **Reload** in `chrome://extensions`, `edge://extensions` or `about:debugging#/runtime/this-firefox` for Zen and Firefox. If the temporary add-on's gone, load it again using the steps below. Reopen the sidebar and any filter tabs. If you used InfinityBuilds Converter, this is the same extension with a new name.
 
@@ -49,7 +49,12 @@ I hit a CAPTCHA testing the live planner, so I could only verify the fill on a s
 
 ### Found the build on YouTube?
 
-Expand the video description. Click **Find builds on this page** if it's there, then **Scan again** if the links loaded late. Pick the build you want. If you see **Open moba.lol/…**, follow it and pick an individual build from the tier list. The extension reads links in the description. It can't pull gear from the video itself.
+1. Open the video and click the extension. Click **Find builds on this page** if you see it. The converter looks for build links in the description and in loaded creator or pinned comments.
+2. Pick the build you want and check the site under its name. If it’s already on Maxroll, open **On Maxroll** and click the guide or planner directly.
+3. If you see a short link or a tier list, check the address before you open it. Pick an individual build on the page it takes you to.
+4. Missing a link? Expand the description or scroll to the pinned comment, then click **Scan again**. If you have the URL, use **Paste a build link** → **Use link**.
+
+Any channel can work. You’ll need a link to a supported build. The extension can’t recreate gear from video footage, narration or a screenshot. If you still have an old report with a missing game version, reload the extension and start a fresh conversion from the video.
 
 ### Missing a translation?
 
@@ -61,6 +66,7 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 
 - **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看配装。
 - **D2Core（暗黑核）**　选择 **D2Core draft**，点 **Prepare D2Core draft**，核对后点 **Approve D2Core draft**。点 **Open D2Core**，新建同职业、同赛季的空白方案，回到报告页点 **Fill blank planner**。请在暗黑核核对并手动保存。自动填入仍在测试中，若无法使用，可按方案复制标题和说明。JSON 文件仅供本地备份。
+- **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴配装链接。已在 Maxroll 的配装可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
 
 ## Just want a loot filter?
@@ -100,6 +106,22 @@ Use **Reveal hidden** before you export. The editor adds protections for Mythics
 The extension uses tab and site access to find builds, read them and save to Maxroll when you approve. Clicking **Fill blank planner** shares your draft with the D2Core page. It may ask for access to another site if you want it to look for build links on a guide page. The standalone filter editor works offline.
 
 You can leave the API key blank. If you add your own Anthropic key, conversions can send build data and guide text to Anthropic **before** you approve either destination. Those requests can cost money. The key is kept in your browser profile without extra encryption.
+
+## Patch notes
+
+### [0.1.3 · Beta 4](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.3-beta.4) · December 15, 2026
+
+- Fixed a timing issue where the converter could read all seven variants of a build and still tell you it couldn’t find the game version. It now waits for the gear data and checks that it matches the build when the version’s missing.
+- YouTube now checks the description and loaded comments from the creator or pinned by the creator. Works across channels, including Shorts and live video pages.
+- Mixed build lists now show the source beside each build and put direct Maxroll links under **On Maxroll**. You can also paste a build link in the sidebar.
+- Added more short links and guide sites. You choose which ones to open.
+- Fixed a case where a timed-out build could leave an extra tab open.
+
+### [0.1.2 · Beta 3](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.2-beta.3) · December 15, 2026
+
+Renamed the extension **Diablo 4 Converter**. Added English and Simplified Chinese build text, experimental D2Core drafts and support for Mobalytics tier-list links.
+
+[All releases and downloads](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases)
 
 ## Found something weird?
 
