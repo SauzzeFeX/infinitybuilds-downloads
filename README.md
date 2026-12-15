@@ -6,11 +6,11 @@ It reads builds from **InfinityBuilds, D2Core, D4Builds, Mobalytics and OP.GG**.
 
 I also wanted to mess with my loot filter without having to open the game. You can do that too. You don't even need a build open.
 
-[Make a LightningMod macro link](#lightningmod-macros) · [Patch notes](#patch-notes)
+[Import a build into LightningMod](#import-a-build-into-lightningmod) · [Make a LightningMod macro link](#lightningmod-macros) · [Patch notes](#patch-notes)
 
 ## Grab the beta
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.8-beta.9/infinitybuilds-converter-chrome-0.1.8.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.8-beta.9/infinitybuilds-converter-firefox-0.1.8.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.8-beta.9/infinitybuilds-converter-edge-0.1.8.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.8-beta.9)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.9-beta.10/infinitybuilds-converter-chrome-0.1.9.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.9-beta.10/infinitybuilds-converter-firefox-0.1.9.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.9-beta.10/infinitybuilds-converter-edge-0.1.9.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.9-beta.10)
 
 For desktop browsers. [See what changed in this update](#patch-notes).
 
@@ -76,7 +76,8 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 
 - **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看配装。
 - **D2Core（暗黑核）**　选择 **D2Core draft**，点 **Prepare D2Core draft**，核对后点 **Approve D2Core draft**。点 **Open D2Core**，新建同职业、同赛季的空白方案，回到报告页点 **Fill blank planner**。请在暗黑核核对并手动保存。自动填入仍在测试中，若无法使用，可按方案复制标题和说明。JSON 文件仅供本地备份。
-- **LightningMod 宏**　打开 **LightningMod macro generator**，选择配装方案，点 **Use suggestions** 或手动选择技能。常规技能用 F3 切换，爆发技能可单独用 V 切换。间隔已填好。点 **Edit** 修改血量、资源、敌人或按键条件。药水和压制传送组合默认关闭。**Test these conditions** 只模拟条件，不执行宏。眩晕解控需要手动操作。核对预览并勾选确认后，可复制 Discord 链接或 T4M2 导入码。请关闭执行功能再检查导入结果。使用未经授权的自动化工具可能导致封号。
+- **导入 LightningMod 配装**　保存到 Maxroll 后点击 **Copy LightningMod build link**。在 LightningMod 按 **F2**，打开 **PLANNER+BUILDS**，粘贴链接并导入，再选配装方案。使用暗黑核时请先手动保存。扩展只会复制能核实的公开配装链接。[查看官方说明](https://www.d4hud.com/help/zhcn/topics/BuildHighlight.htm)。
+- **LightningMod 宏**　展开 **LightningMod macro generator**，选择方案，点 **Use suggestions** 或自行选择技能。**Toggle** 用按键开关，**Automatic** 在满足条件时自动执行。点 **Set keybind** 后按下新键，按 Esc 取消。位移技能默认手动。核对后将 **Copy T4M2 code** 的内容粘贴到宏导入界面。**Copy Discord link** 用于分享预览。请先关闭执行功能再检查导入结果。未经授权的自动化操作可能导致封号。
 - **生成过滤器**　选好配装后，点击 **Build a filter from this gear**，选择配装方案。在 **Build targets** 查看匹配的装备和词缀数量。导入前请展开 **Check before importing**，检查遗漏或尚未在游戏中验证的词缀。
 - **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴配装链接。已在 Maxroll 的配装可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
@@ -143,31 +144,50 @@ Reports last for the browser session. Saved translation memory and AI answers ex
 
 Each release includes `SHA256SUMS.txt`. On Windows, run `Get-FileHash .\your-download.zip -Algorithm SHA256` in PowerShell with your ZIP's filename and compare it with the matching line before unzipping.
 
+## Import a build into LightningMod
+
+1. After you save to Maxroll, click **Copy LightningMod build link** next to the saved build. Anyone with that link can open the unlisted planner, so treat it like a share link.
+2. In LightningMod, press **F2** and open **PLANNER+BUILDS**. Paste the link and click **Import**.
+3. Pick your variant in LightningMod and check the skill tree and Paragon board. One planner link covers all the variants saved together. [LightningMod lists this feature as license only](https://www.d4hud.com/help/enus/topics/BuildHighlight.htm).
+
+**Using D2Core?** Fill the blank planner, review it and save it yourself. Keep that tab open and come back to the report. The button checks for a matching public save. It never changes visibility. If it can’t verify the save, copy the saved planner address from D2Core yourself. [The Chinese instructions show the D2Core URL format](https://www.d4hud.com/help/zhcn/topics/BuildHighlight.htm).
+
 ## LightningMod macros
 
-Open a build report and expand **LightningMod macro generator**. In **Gear targets**, click **Open macros**. You don’t have to save the build anywhere.
+If you just want the build, you’re done. For macros, open **LightningMod macro generator** on the report or **Open macros** from Gear targets. You can do this without saving to a planner.
 
-1. Pick the variant you play and click **Use suggestions**. Check the keys next to the skills. **F3** toggles the main rotation. If there's a burst skill on **V**, toggle that separately. Check for key conflicts in your setup.
-2. Click a skill to add or remove it. **Edit** changes its key, delay and conditions. Clear the delay to use my starting value. **Reset this skill** restores its settings. **Clear** deselects everything.
-3. Open **Test these conditions**. Try moving the pack away, draining your resource or lowering your health. Watch which rules still match. The sliders won't change your code.
-4. Tick **I reviewed these settings** and choose **Copy Discord link** or **Copy T4M2 code**. Switching variants keeps your edits for each one and clears the review. Copy your draft before closing or reloading the report.
+1. Pick your variant and hit **Use suggestions**, or click the skills you want. Click again to remove one.
+2. Leave **Toggle** on to start and stop combat with **F3** and burst with **V**. To change a key, click **Set keybind** and press it. **Automatic** lets eligible suggestions run when their conditions match. Turn off **Execute Macros** in LightningMod to stop automatic rules.
+3. Expand a group to see its spells and conditions. **Edit** changes a single skill. **Test these conditions** lets you move enemies away or lower your health without changing your code.
+4. Review your settings. **Copy T4M2 code** goes in the LightningMod macro importer. **Copy Discord link** gives friends a preview where they can copy the same code without the extension.
 
-**Why did it pick that skill?**
+**Names in LightningMod** shows the set’s rule names before you import. For example, you might see **Potion <55% (toggle F3)** or **Inferno feed Overpower (hold R)**. A Discord link includes class, stage when recognized, variant number and rules. It leaves out your build title, guide text, planner address and account details. Old links keep their original code. Make a fresh one for the new names.
 
-Open **How these suggestions work** for the reasons and **Read the guide rotation** to check the author's wording. I use the equipped skill bar for that variant. A guide can mention Teleport without telling you to cast it. If it says to keep Ice Armor up, the suggestion checks for enemies even at full health. If it says to save the skill for a stun, it stays manual.
+<details>
+<summary>Keys, timing and the optional Teleport combo</summary>
 
-- **F3** can cover one main attack, one defense and support skills the guide calls for. If I can't read the rotation, the starting point is a repeat attack and a low-health defense where available. You can still choose your own skills.
-- **Repeat delay** is in milliseconds. I start Ball Lightning at 100 ms when the guide uses it as the main attack, Ice Armor at 500 ms and Hydra at 3,000 ms. These are editable estimates. [LightningMod handles each timer separately](https://www.d4hud.com/help/enus/topics/Macros.htm). Skills can compete for a cast and still have their own cooldowns.
-- **Enemies nearby** checks a radius around your hero or around either your hero or cursor. A crowd can add up to the same weight as an elite. **Resource above** adds a separate percentage check, even if you choose **Health OR enemies**. Clear the resource field to turn it off.
-- **Potion on F3** is optional. It can fire on the same hit as a low-health defense. **Automatic** skill rules need a condition and use no key once execution is enabled.
-- **Inferno + Teleport** only appears when both are equipped and the variant guide explicitly links them through Overpower. It replaces those two individual rules. Choose **Toggle V** or **Hold E**. Teleport can move you repeatedly. Toggle V off or release E to stop the pair. Choose **Keep separate** to restore your individual edits.
-- **Stuns** stay manual. I couldn't verify a [stun trigger](https://www.d4hud.com/help/zhcn/topics/images/Macros_AddCondition.jpg). Channelled skills only get a click. Check any special timing in the guide before you add a skill.
+- **Set keybind** accepts one letter, top-row number or F1–F12 using US keyboard positions. Escape cancels. Some keys are reserved by the browser or system. Check for conflicts in LightningMod.
+- Switching variants keeps separate edits until you close or reload the report. A skill with its own key or activation keeps that choice when you change modes. **Reset this skill** restores its defaults. **Clear** deselects everything.
+- **Read the guide rotation** shows the author’s advice. **How these suggestions work** explains the picks. The generator uses equipped skills. It leaves movement and emergency escapes under your control by default.
+- Delays are editable estimates in milliseconds. [LightningMod handles each rule separately](https://www.d4hud.com/help/enus/topics/Macros.htm). Sharing a key doesn’t guarantee cast order or simultaneous casts. Enemy weight adds up across a group. Resource checks use a percentage of your maximum.
+- **Potion** starts off. A potion and low-health defense can both trigger on the same hit. Stun breaks stay manual. Channelled skills only get a click.
+- **Inferno + Teleport** appears only when a matching guide and equipped skills support it. It replaces those two individual rules. Choose Hold, Toggle or Automatic deliberately. Automatic checks for enemies near your hero and can move you repeatedly, including into danger. **Keep separate** restores the original edits. Check how LightningMod handles exactly one Overpower stack.
 
-**Got a link?** Open it, review the picks and copy the code. You don’t need the extension. The link contains the class, variant number, powers and rule settings. It leaves out guide text, build URLs and account details. Older links still show the original code.
+</details>
 
-This is a beta. I’ve checked real exports and tested sharing. I haven’t verified the import in LightningMod. Check the thresholds there with execution off, especially at exactly one Overpower stack. The converter and preview never run macros. [Blizzard warns that unauthorized automation can get your account banned](https://us.forums.blizzard.com/en/d4/t/a-notice-regarding-unauthorized-game-modifying-software-in-diablo-iv/102121).
+Keep execution off while you check the import. I’ve tested the codes and sharing, but haven’t run them in LightningMod. The converter and viewer never run macros. [Blizzard warns that unauthorized automation can get your account banned](https://us.forums.blizzard.com/en/d4/t/a-notice-regarding-unauthorized-game-modifying-software-in-diablo-iv/102121).
+
+Diablo IV skill artwork © Blizzard Entertainment. Spell icons sourced via [Wowhead](https://www.wowhead.com/diablo-4) and matched using [DiabloTools game data](https://github.com/DiabloTools/d4data/tree/8c3caff). This is an independent fan project.
 
 ## Patch notes
+
+### [0.1.9 · Beta 10](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.9-beta.10) · December 15, 2026
+
+- Added **Copy LightningMod build link** next to the saved planner. Paste it under **PLANNER+BUILDS** and pick your variant there.
+- The macro editor now shows the actual icons for all 198 supported spells. Click a group to see what fires together and what each skill checks.
+- Imported sets use the main skill, class and recognized stage. Individual names show useful conditions and keys.
+- Choose **Toggle** or **Automatic** for suggestions. Click **Set keybind** and press a key to change it. Movement stays manual unless you choose it.
+- Kept the macro editor in place when the report updates. Older Discord links still open with their original code.
 
 ### [0.1.8 · Beta 9](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.8-beta.9) · December 15, 2026
 
