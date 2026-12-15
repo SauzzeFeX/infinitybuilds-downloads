@@ -10,7 +10,7 @@ I also wanted to mess with my loot filter without having to open the game. You c
 
 ## Grab the beta
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.5-beta.6/infinitybuilds-converter-chrome-0.1.5.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.5-beta.6/infinitybuilds-converter-firefox-0.1.5.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.5-beta.6/infinitybuilds-converter-edge-0.1.5.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.5-beta.6)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.6-beta.7/infinitybuilds-converter-chrome-0.1.6.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.6-beta.7/infinitybuilds-converter-firefox-0.1.6.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.6-beta.7/infinitybuilds-converter-edge-0.1.6.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.6-beta.7)
 
 For desktop browsers. [See what changed in this update](#patch-notes).
 
@@ -142,6 +142,12 @@ The generator checks what’s actually on the skill bar. It looks for a repeat a
 This is a beta. I’ve checked the format against real exports and tested sharing, but haven’t verified an in-app import. Inspect the import in LightningMod with execution off. Nothing runs in the extension or the preview. [Blizzard warns that unauthorized automation can get your account banned](https://us.forums.blizzard.com/en/d4/t/a-notice-regarding-unauthorized-game-modifying-software-in-diablo-iv/102121).
 
 ## Patch notes
+
+### [0.1.6 · Beta 7](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.6-beta.7) · December 15, 2026
+
+- Fixed a “No build data found” error on InfinityBuilds. If you went from one guide to another, the sidebar could show BallKuna while the page still had data for the previous build.
+- The converter checks which build you’re on and can recover the gear directly from the open page. If it can only get the current variant’s notes, the report tells you.
+- If you switch guides during a read, the converter stops. Wait for the new gear to show up and click **Try again**.
 
 ### [0.1.5 · Beta 6](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.5-beta.6) · December 15, 2026
 
