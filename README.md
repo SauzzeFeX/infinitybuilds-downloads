@@ -10,7 +10,7 @@ I also wanted to mess with my loot filter without having to open the game. You c
 
 ## Grab the beta
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.6-beta.7/infinitybuilds-converter-chrome-0.1.6.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.6-beta.7/infinitybuilds-converter-firefox-0.1.6.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.6-beta.7/infinitybuilds-converter-edge-0.1.6.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.6-beta.7)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.7-beta.8/infinitybuilds-converter-chrome-0.1.7.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.7-beta.8/infinitybuilds-converter-firefox-0.1.7.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.7-beta.8/infinitybuilds-converter-edge-0.1.7.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.7-beta.8)
 
 For desktop browsers. [See what changed in this update](#patch-notes).
 
@@ -68,7 +68,7 @@ Hit **Copy import code** for Diablo IV or **Save Loot Filter** for a text file w
 
 ### Missing a translation?
 
-Open **Review untranslated passages** in the report. Enter the line number, a space and your translation on each line. Keep the numbers from the original, then click **Apply translations**. For example, if line 1 says “Endgame”, enter `1 终局`. Check the preview before saving. Common labels work locally. Longer notes may need your help or the optional Claude setting. I haven't had someone fluent check every Chinese translation.
+Open **Review untranslated passages** in the report. Enter the line number, a space and your translation on each line. Keep the numbers from the original, then click **Apply translations**. For example, if line 1 says “Endgame”, enter `1 终局`. Check the preview before saving. Common labels work locally. You can also try [on-device translation](#translate-on-this-device) where available. I haven't had someone fluent check every Chinese translation.
 
 ### 简体中文快速上手
 
@@ -80,6 +80,7 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 - **生成过滤器**　选好配装后，点击 **Build a filter from this gear**，选择配装方案。在 **Build targets** 查看匹配的装备和词缀数量。导入前请展开 **Check before importing**，检查遗漏或尚未在游戏中验证的词缀。
 - **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴配装链接。已在 Maxroll 的配装可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
+- **隐私**　默认不使用云端 AI。支持本地翻译的浏览器会显示 **Translate on this device**，首次使用可能需要下载语言包。只有勾选 **Use AI for this build** 后，才会将该构筑的数据和说明发送给 Anthropic，可能产生费用。
 
 ## Just want a loot filter?
 
@@ -113,11 +114,34 @@ Say you want a legendary ring with crit chance. Pick Legendary, Ring and Critica
 
 Use **Reveal hidden** before you export. The editor adds protections for Mythics, Uniques, sets, Greater Affixes, Ancestral gear and Codex upgrades when you hide things. The preview uses sample drops, so it can't show you every possible roll.
 
-## Permissions and the optional Claude setting
+## Privacy and optional AI
 
 The extension uses tab and site access to find builds, read them and save to Maxroll when you approve. Clicking **Fill blank planner** shares your draft with the D2Core page. It may ask for access to another site if you want it to look for build links on a guide page. The standalone filter editor works offline.
 
-You can leave the API key blank. If you add your own Anthropic key, conversions can send build data and guide text to Anthropic **before** you approve either destination. Those requests can cost money. The key is kept in your browser profile without extra encryption.
+**You can leave Claude off.** You can convert builds, make filters and use the built-in game dictionaries without a key. Reading guides and game catalogs still needs the internet. Saving to Maxroll or filling a D2Core draft requires your approval. Private windows are disabled for this extension.
+
+### Translate on this device
+
+Open **Review untranslated passages** in a report. If your browser supports the English and Simplified Chinese pair, click **Translate on this device**. The browser may need a language pack first. You can cancel, review the draft, fix a line or type it yourself. Click **Apply translations** when you're happy with it. The extension leaves uncertain lines for review and never switches to Claude on its own.
+
+This helps with guide text. Equipment and skills still use the converter's game data. Browser support varies. I’d check the manual fields first if you’re on Zen or Edge. You don't need to install Ollama or create an account.
+
+### If you want to use Claude
+
+1. Use a dedicated Anthropic key. Set a spending limit with the provider and keep the key out of screenshots and bug reports.
+2. In Settings, enter your key and click **Use for this session**. **Test key** contacts Anthropic to check access without sending a build. If you used an older beta, choose **Move to this session** to remove the saved copy and use it once you opt in, or **Remove all keys** to delete it.
+3. On the build you want, open the AI section. Check the model and limits, then tick **Use AI for this build**. Only do this for guides you’re comfortable sharing with Anthropic. Matching, translation and review may send build names, gear, skills and guide text before you approve a save. Private details in ordinary prose can still get through.
+4. The next conversion starts with AI off. The default limits of $0.50 per conversion and $10 per month are estimates. Provider charges can differ. An interrupted request can count toward your local estimate. Set either limit to zero to disable paid calls.
+
+The key lives in browser session storage. Other trusted parts of the extension can access that storage. It's safer to keep Claude off on a shared or untrusted computer. **Remove all keys** stops future requests and asks the browser to cancel any in progress. A request that reached Anthropic may still be charged. Revoke a lost or exposed key with Anthropic too.
+
+### History and bug reports
+
+Reports last for the browser session. Saved translation memory and AI answers expire after 30 days. In Settings, **Clear local history** removes those reports and cached results. It keeps your filter drafts, overrides, session key and spending totals. Downloaded files and builds you already saved online stay where you put them.
+
+**Save diagnostics** gives you the version, site, variant and issue counts and recognized issue codes. Read it before sharing. Please keep keys, raw captures, personal data and private planner links out of public issues. [Report a security problem privately](https://github.com/SauzzeFeX/infinitybuilds-downloads/security/advisories/new).
+
+Each release includes `SHA256SUMS.txt`. On Windows, run `Get-FileHash .\your-download.zip -Algorithm SHA256` in PowerShell with your ZIP's filename and compare it with the matching line before unzipping.
 
 ## LightningMod macros
 
@@ -142,6 +166,13 @@ The generator checks what’s actually on the skill bar. It looks for a repeat a
 This is a beta. I’ve checked the format against real exports and tested sharing, but haven’t verified an in-app import. Inspect the import in LightningMod with execution off. Nothing runs in the extension or the preview. [Blizzard warns that unauthorized automation can get your account banned](https://us.forums.blizzard.com/en/d4/t/a-notice-regarding-unauthorized-game-modifying-software-in-diablo-iv/102121).
 
 ## Patch notes
+
+### [0.1.7 · Beta 8](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.7-beta.8) · December 15, 2026
+
+- Added **Translate on this device** for English and Simplified Chinese when your browser supports it. Review the draft and edit it before applying. No key or extra app required.
+- Claude starts off for every build. **Use AI for this build** shows the model and your estimated limits before you choose. Old keys stay off until you move or remove them in Settings.
+- Keys now last for one browser session. Removing a key cancels outstanding requests. The converter reserves estimated costs before sending a request and skips automatic provider retries.
+- Added **Clear local history** and **Save diagnostics**. The download contains counts and recognized issue codes instead of a copy of your guide.
 
 ### [0.1.6 · Beta 7](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.6-beta.7) · December 15, 2026
 
@@ -187,4 +218,4 @@ Renamed the extension **Diablo 4 Converter**. Added English and Simplified Chine
 
 Issues are public. Please keep private planner links, API keys and account info out of them.
 
-This repo is for downloads and bug reports. The Source code links GitHub adds to releases just contain this page and the screenshots.
+This repo is for downloads and bug reports. The Source code links GitHub adds to releases just contain the README, screenshots and public macro preview.
