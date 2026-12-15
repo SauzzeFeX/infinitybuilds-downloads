@@ -56,6 +56,14 @@ I hit a CAPTCHA testing the live planner, so I could only verify the fill on a s
 
 Any channel can work. You’ll need a link to a supported build. The extension can’t recreate gear from video footage, narration or a screenshot. If you still have an old report with a missing game version, reload the extension and start a fresh conversion from the video.
 
+### Make a filter from a build
+
+Pick a supported build in the sidebar, then click **Build a filter from this gear**. Choose the variant and how strict you want the filter. **Rare & up** keeps everything visible by default.
+
+Check **Build targets** and the preview. A named item uses the **Build Uniques** color even if it’s Mythic. **Check before importing** lists anything the filter couldn’t match or that still needs checking in game. If you see **General highlights only**, the code has no build-specific targets.
+
+Hit **Copy import code** for Diablo IV or **Save Loot Filter** for a text file with the same code and rules. If you got the old five-rule filter, reload the extension and make a fresh one from the build.
+
 ### Missing a translation?
 
 Open **Review untranslated passages** in the report. Enter the line number, a space and your translation on each line. Keep the numbers from the original, then click **Apply translations**. For example, if line 1 says “Endgame”, enter `1 终局`. Check the preview before saving. Common labels work locally. Longer notes may need your help or the optional Claude setting. I haven't had someone fluent check every Chinese translation.
@@ -66,6 +74,7 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 
 - **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看配装。
 - **D2Core（暗黑核）**　选择 **D2Core draft**，点 **Prepare D2Core draft**，核对后点 **Approve D2Core draft**。点 **Open D2Core**，新建同职业、同赛季的空白方案，回到报告页点 **Fill blank planner**。请在暗黑核核对并手动保存。自动填入仍在测试中，若无法使用，可按方案复制标题和说明。JSON 文件仅供本地备份。
+- **生成过滤器**　选好配装后，点击 **Build a filter from this gear**，选择配装方案。在 **Build targets** 查看匹配的装备和词缀数量。导入前请展开 **Check before importing**，检查遗漏或尚未在游戏中验证的词缀。
 - **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴配装链接。已在 Maxroll 的配装可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
 
@@ -111,6 +120,9 @@ You can leave the API key blank. If you add your own Anthropic key, conversions 
 
 ### [0.1.3 · Beta 4](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.3-beta.4) · December 15, 2026
 
+- Fixed build filters that showed generic highlights even though the build had named gear. The Umbral Chains Warlock example now picks up all six named items and the stats on the chest, pants and both rings.
+- Gear filters run locally, even with a Claude key set. The sidebar shows what it’s waiting for. Mobalytics skips the second page request when the loaded build matches the link.
+- The preview names your items. **Build targets** counts what made it into the import code. Check the notes for any missing or unverified stats.
 - Fixed a timing issue where the converter could read all seven variants of a build and still tell you it couldn’t find the game version. It now waits for the gear data and checks that it matches the build when the version’s missing.
 - YouTube now checks the description and loaded comments from the creator or pinned by the creator. Works across channels, including Shorts and live video pages.
 - Mixed build lists now show the source beside each build and put direct Maxroll links under **On Maxroll**. You can also paste a build link in the sidebar.
