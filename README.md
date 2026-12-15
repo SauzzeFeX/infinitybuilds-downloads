@@ -10,7 +10,7 @@ I also wanted to mess with my loot filter without having to open the game. You c
 
 ## Grab the beta
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.7-beta.8/infinitybuilds-converter-chrome-0.1.7.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.7-beta.8/infinitybuilds-converter-firefox-0.1.7.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.7-beta.8/infinitybuilds-converter-edge-0.1.7.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.7-beta.8)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.8-beta.9/infinitybuilds-converter-chrome-0.1.8.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.8-beta.9/infinitybuilds-converter-firefox-0.1.8.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.8-beta.9/infinitybuilds-converter-edge-0.1.8.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.8-beta.9)
 
 For desktop browsers. [See what changed in this update](#patch-notes).
 
@@ -76,7 +76,7 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 
 - **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看配装。
 - **D2Core（暗黑核）**　选择 **D2Core draft**，点 **Prepare D2Core draft**，核对后点 **Approve D2Core draft**。点 **Open D2Core**，新建同职业、同赛季的空白方案，回到报告页点 **Fill blank planner**。请在暗黑核核对并手动保存。自动填入仍在测试中，若无法使用，可按方案复制标题和说明。JSON 文件仅供本地备份。
-- **LightningMod 宏**　打开 **LightningMod macro generator**，选择配装方案，点 **Use suggestions** 或手动选择技能。默认用 F3 切换开关，间隔已填好。点 **Edit** 修改血量、敌人或按键条件。**Test these conditions** 只模拟条件，不执行宏。眩晕解控需要手动操作。核对预览并勾选确认后，可复制 Discord 链接或 T4M2 导入码。请关闭执行功能再检查导入结果。使用未经授权的自动化工具可能导致封号。
+- **LightningMod 宏**　打开 **LightningMod macro generator**，选择配装方案，点 **Use suggestions** 或手动选择技能。常规技能用 F3 切换，爆发技能可单独用 V 切换。间隔已填好。点 **Edit** 修改血量、资源、敌人或按键条件。药水和压制传送组合默认关闭。**Test these conditions** 只模拟条件，不执行宏。眩晕解控需要手动操作。核对预览并勾选确认后，可复制 Discord 链接或 T4M2 导入码。请关闭执行功能再检查导入结果。使用未经授权的自动化工具可能导致封号。
 - **生成过滤器**　选好配装后，点击 **Build a filter from this gear**，选择配装方案。在 **Build targets** 查看匹配的装备和词缀数量。导入前请展开 **Check before importing**，检查遗漏或尚未在游戏中验证的词缀。
 - **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴配装链接。已在 Maxroll 的配装可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
@@ -145,27 +145,36 @@ Each release includes `SHA256SUMS.txt`. On Windows, run `Get-FileHash .\your-dow
 
 ## LightningMod macros
 
-**Want the quick setup?** Open your build report and expand **LightningMod macro generator**. If you're on **Gear targets**, click **Open macros**. You don’t have to save the build anywhere.
+Open a build report and expand **LightningMod macro generator**. In **Gear targets**, click **Open macros**. You don’t have to save the build anywhere.
 
-1. Pick your variant. Click **Use suggestions** or click the skills you want. I left the generator optional so opening a report won’t select anything for you.
-2. **F3** toggles the selected rules on and off. I filled in the delays for you. Hit **Edit** on a skill to change its key, delay or conditions. **Clear** deselects your picks. **Reset this skill** restores its suggested settings.
-3. Open **Test these conditions** to try different health levels and nearby enemies. This is a local preview of the conditions. The game still decides whether a skill can actually fire.
-4. Check the preview and tick **I reviewed these settings**. **Copy Discord link** gives you a link anyone can open. **Copy T4M2 code** copies the import string. Changing variants or settings clears your review. Copy the code before closing or reloading the page.
+1. Pick the variant you play and click **Use suggestions**. Check the keys next to the skills. **F3** toggles the main rotation. If there's a burst skill on **V**, toggle that separately. Check for key conflicts in your setup.
+2. Click a skill to add or remove it. **Edit** changes its key, delay and conditions. Clear the delay to use my starting value. **Reset this skill** restores its settings. **Clear** deselects everything.
+3. Open **Test these conditions**. Try moving the pack away, draining your resource or lowering your health. Watch which rules still match. The sliders won't change your code.
+4. Tick **I reviewed these settings** and choose **Copy Discord link** or **Copy T4M2 code**. Switching variants keeps your edits for each one and clears the review. Copy your draft before closing or reloading the report.
 
-**How I picked the defaults**
+**Why did it pick that skill?**
 
-The generator checks what’s actually on the skill bar. It looks for a repeat attack and a protective skill, favoring guide mentions. I left movement, channelled skills and confirmed stun breaks out of the quick picks. If the guide says to save a skill for a particular situation, read that part before you add it. The converter can miss a condition in the guide.
+Open **How these suggestions work** for the reasons and **Read the guide rotation** to check the author's wording. I use the equipped skill bar for that variant. A guide can mention Teleport without telling you to cast it. If it says to keep Ice Armor up, the suggestion checks for enemies even at full health. If it says to save the skill for a stun, it stays manual.
 
-- **Repeat delay** is the shortest time between attempts for one skill. My starting points are 150 ms for repeat attacks, 500 ms for protective skills and most cooldowns, and 1,000 ms for the rest. Clearing the field restores the suggestion. [LightningMod treats the interval separately from the game cooldown](https://www.d4hud.com/help/enus/topics/Macros.htm).
-- **Low health** starts at 50% on supported protective skills. **Enemies nearby** uses distance and total enemy weight. Several enemies can add up to the same weight as one elite. Choose **AND** to require both checks or **OR** for either. Check the exact health comparison in LightningMod after importing.
-- **Toggle V** gives a second key. **Hold E** is optional. **Automatic** requires a condition here and needs no key once execution is enabled. Separate rules can share a key. There’s no promise they’ll fire together or in a particular order.
-- **Stuns** are manual. I couldn't verify a stun trigger in [LightningMod’s condition list](https://www.d4hud.com/help/zhcn/topics/images/Macros_AddCondition.jpg). A low-health rule can spend your escape early. Keep that skill off the list if you want it ready for a stun. Channelled skills only get a click. Guide-specific buff, resource and timing instructions stay in the guide.
+- **F3** can cover one main attack, one defense and support skills the guide calls for. If I can't read the rotation, the starting point is a repeat attack and a low-health defense where available. You can still choose your own skills.
+- **Repeat delay** is in milliseconds. I start Ball Lightning at 100 ms when the guide uses it as the main attack, Ice Armor at 500 ms and Hydra at 3,000 ms. These are editable estimates. [LightningMod handles each timer separately](https://www.d4hud.com/help/enus/topics/Macros.htm). Skills can compete for a cast and still have their own cooldowns.
+- **Enemies nearby** checks a radius around your hero or around either your hero or cursor. A crowd can add up to the same weight as an elite. **Resource above** adds a separate percentage check, even if you choose **Health OR enemies**. Clear the resource field to turn it off.
+- **Potion on F3** is optional. It can fire on the same hit as a low-health defense. **Automatic** skill rules need a condition and use no key once execution is enabled.
+- **Inferno + Teleport** only appears when both are equipped and the variant guide explicitly links them through Overpower. It replaces those two individual rules. Choose **Toggle V** or **Hold E**. Teleport can move you repeatedly. Toggle V off or release E to stop the pair. Choose **Keep separate** to restore your individual edits.
+- **Stuns** stay manual. I couldn't verify a [stun trigger](https://www.d4hud.com/help/zhcn/topics/images/Macros_AddCondition.jpg). Channelled skills only get a click. Check any special timing in the guide before you add a skill.
 
-**Got a link?** Open it, review the picks and copy the code. You don’t need the extension. It only shares the class, variant number, powers, activation settings, delays and conditions. Guide text, build URLs and account details stay out. Older links still show the original code.
+**Got a link?** Open it, review the picks and copy the code. You don’t need the extension. The link contains the class, variant number, powers and rule settings. It leaves out guide text, build URLs and account details. Older links still show the original code.
 
-This is a beta. I’ve checked the format against real exports and tested sharing, but haven’t verified an in-app import. Inspect the import in LightningMod with execution off. Nothing runs in the extension or the preview. [Blizzard warns that unauthorized automation can get your account banned](https://us.forums.blizzard.com/en/d4/t/a-notice-regarding-unauthorized-game-modifying-software-in-diablo-iv/102121).
+This is a beta. I’ve checked real exports and tested sharing. I haven’t verified the import in LightningMod. Check the thresholds there with execution off, especially at exactly one Overpower stack. The converter and preview never run macros. [Blizzard warns that unauthorized automation can get your account banned](https://us.forums.blizzard.com/en/d4/t/a-notice-regarding-unauthorized-game-modifying-software-in-diablo-iv/102121).
 
 ## Patch notes
+
+### [0.1.8 · Beta 9](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.8-beta.9) · December 15, 2026
+
+- **Use suggestions** now reads the selected rotation and checks the equipped skills. There are starting settings for 198 powers across eight classes.
+- Split regular casts and burst damage across two toggles. Added an optional potion and an optional Inferno + Teleport combo for matching guides.
+- Added resource, cursor distance and Overpower checks to the preview. You can try them in a shared link too.
+- Kept movement, channels and stun breaks out of the quick picks. The editor explains what it left for you and why.
 
 ### [0.1.7 · Beta 8](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.7-beta.8) · December 15, 2026
 
