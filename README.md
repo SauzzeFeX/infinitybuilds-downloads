@@ -6,9 +6,11 @@ It reads builds from **InfinityBuilds, D2Core, D4Builds, Mobalytics and OP.GG**.
 
 I also wanted to mess with my loot filter without having to open the game. You can do that too. You don't even need a build open.
 
+[Make a LightningMod macro link](#lightningmod-macros) · [Patch notes](#patch-notes)
+
 ## Grab the beta
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.3-beta.4/infinitybuilds-converter-chrome-0.1.3.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.3-beta.4/infinitybuilds-converter-firefox-0.1.3.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.3-beta.4/infinitybuilds-converter-edge-0.1.3.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.3-beta.4)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.4-beta.5/infinitybuilds-converter-chrome-0.1.4.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.4-beta.5/infinitybuilds-converter-firefox-0.1.4.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.4-beta.5/infinitybuilds-converter-edge-0.1.4.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.4-beta.5)
 
 For desktop browsers. [See what changed in this update](#patch-notes).
 
@@ -74,6 +76,7 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 
 - **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看配装。
 - **D2Core（暗黑核）**　选择 **D2Core draft**，点 **Prepare D2Core draft**，核对后点 **Approve D2Core draft**。点 **Open D2Core**，新建同职业、同赛季的空白方案，回到报告页点 **Fill blank planner**。请在暗黑核核对并手动保存。自动填入仍在测试中，若无法使用，可按方案复制标题和说明。JSON 文件仅供本地备份。
+- **LightningMod 宏**　打开报告里的 **LightningMod macro generator**，选择配装方案。所有技能默认跳过。选好按键后，检查预览并勾选确认。**Copy Discord link** 复制分享链接，**Copy T4M2 code** 复制导入码。宏不会自动运行。尚未在 LightningMod 中验证导入，请先关闭执行功能并检查条件和按键。
 - **生成过滤器**　选好配装后，点击 **Build a filter from this gear**，选择配装方案。在 **Build targets** 查看匹配的装备和词缀数量。导入前请展开 **Check before importing**，检查遗漏或尚未在游戏中验证的词缀。
 - **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴配装链接。已在 Maxroll 的配装可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
@@ -116,7 +119,27 @@ The extension uses tab and site access to find builds, read them and save to Max
 
 You can leave the API key blank. If you add your own Anthropic key, conversions can send build data and guide text to Anthropic **before** you approve either destination. Those requests can cost money. The key is kept in your browser profile without extra encryption.
 
+## LightningMod macros
+
+I added this for anyone who wants to share their setup without typing it all out in Discord. It’s optional. You can ignore it and convert builds just like before.
+
+1. Read a build and open **LightningMod macro generator** on the report or in **Gear targets**. You don’t need to save the build to a planner.
+2. Pick a variant. The generator checks that variant’s equipped skills. When it finds rotation advice, it shows the guide’s wording for you to review. If it can’t verify a skill, it leaves it out.
+3. Everything starts on **Skip**. Pick **Hold E** or **F3** for each skill you want. Those are the two key setups I could check against an export. Leave **Wait** empty unless you know the raw value LightningMod expects. Skills on the same key can fire together.
+4. Check the preview and tick **I reviewed these settings**. **Copy Discord link** gives you a short link to paste into chat. **Copy T4M2 code** gives you the import string. Changing variants or settings requires a new review.
+
+**Got a link?** Open the full link, review the skills and copy the code. You don’t need the extension. Import it in LightningMod’s Macros window with execution off. Each entry is a single cast. The generator leaves conditions empty. Add any resource, buff or enemy checks from your guide yourself. Check the keys and timing before enabling anything. [LightningMod’s macro guide](https://www.d4hud.com/help/enus/topics/Macros.htm)
+
+The link contains the class, variant number, chosen powers, keys and any wait values. Anyone with it can see those choices. The preview generates the code locally. It doesn’t run macros or send your guide notes, build URL or account info. This is an experimental converter link. I’ve checked the data against a real export but haven’t confirmed an import in LightningMod.
+
 ## Patch notes
+
+### [0.1.4 · Beta 5](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.4-beta.5) · December 15, 2026
+
+- Added an optional **LightningMod macro generator** to build reports and Gear targets. Switch variants to see the skills actually on that bar. If the guide describes a rotation, you’ll see relevant excerpts alongside the controls.
+- Review your picks, then copy a T4M2 draft or a Discord link. Friends can open the link and copy the same code without the extension. Names, guide text and account details stay out of the link.
+- Fixed InfinityBuilds links opening the first gear variant when you picked a different one.
+- I checked the code against a real export. I haven’t tested importing it into LightningMod itself. Check the keys, conditions and timing before turning anything on.
 
 ### [0.1.3 · Beta 4](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.3-beta.4) · December 15, 2026
 
