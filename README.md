@@ -1,22 +1,22 @@
 # Diablo 4 Converter
 
-[Setup guide](#setup-guide-start-here) · [Troubleshooting](#troubleshooting)
+[Setup guide](#setup-guide-start-here) · [Troubleshooting](#troubleshooting) · [Update](#5-updating) · [Loot filters](#just-want-a-loot-filter) · [LightningMod builds](#import-a-build-into-lightningmod) · [Macros](#lightningmod-macros) · [简体中文](#简体中文快速上手) · [Patch notes](#patch-notes)
 
-I got tired of finding a D4 build I wanted to try and then having to sit there and remake the whole damn thing in Maxroll. So I made a browser extension lol.
+Review builds from InfinityBuilds, D2Core, D4Builds, Mobalytics and OP.GG before saving to Maxroll or preparing an experimental D2Core draft. Edit loot filters with a live preview, or export builds and macros for LightningMod.
 
-It reads builds from **InfinityBuilds, D2Core, D4Builds, Mobalytics and OP.GG**. You get to see what carries over, what ends up in the notes and what's missing before you save anything to Maxroll. You can also prep a D2Core draft and choose English or Simplified Chinese for the build text.
-
-I also wanted to mess with my loot filter without having to open the game. You can do that too. You don't even need a build open.
-
-[Import a build into LightningMod](#import-a-build-into-lightningmod) · [Make a LightningMod macro link](#lightningmod-macros) · [Patch notes](#patch-notes)
+<p align="center"><img src="docs/icons/passage.svg" alt="" width="100%"></p>
 
 ## Grab the beta
 
-**0.1.12 · Beta 13** · December 19, 2026
+**0.1.12 · Beta 13** · December 19, 2026 · Desktop browsers
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-chrome-0.1.12.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-firefox-0.1.12.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-edge-0.1.12.zip) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/SHA256SUMS.txt) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13)
+| Your browser | Download this |
+|---|---|
+| Chrome | [`infinitybuilds-converter-chrome-0.1.12.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-chrome-0.1.12.zip) |
+| Edge | [`infinitybuilds-converter-edge-0.1.12.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-edge-0.1.12.zip) |
+| Firefox or Zen | [`infinitybuilds-converter-firefox-0.1.12.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-firefox-0.1.12.zip) |
 
-For desktop browsers. [See what changed in this update](#patch-notes).
+[Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/SHA256SUMS.txt) · [What changed](#patch-notes)
 
 ## Setup guide (start here)
 
@@ -24,13 +24,7 @@ You need a desktop computer with Chrome, Edge, Firefox (128 or newer) or Zen. Th
 
 ### 1. Download the right ZIP
 
-Open the [0.1.12 · Beta 13 release page](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13), scroll to **Assets** and click one file.
-
-| Your browser | Download this |
-|---|---|
-| Chrome | `infinitybuilds-converter-chrome-0.1.12.zip` |
-| Edge | `infinitybuilds-converter-edge-0.1.12.zip` |
-| Firefox or Zen | `infinitybuilds-converter-firefox-0.1.12.zip` |
+Click your browser's file in [Grab the beta](#grab-the-beta), or open the [0.1.12 · Beta 13 release page](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13), scroll to **Assets** and click it.
 
 Do **not** pick **Source code (zip)** or **Source code (tar.gz)**, and don't use the green **Code** button. Those don't contain the extension. `SHA256SUMS.txt` is an optional download check.
 
@@ -63,17 +57,10 @@ Private and incognito windows aren't supported.
 
 ### 4. Convert your first build
 
-1. Sign in to [maxroll.gg](https://maxroll.gg) in the same browser.
-2. Open one build on InfinityBuilds, D2Core, D4Builds, Mobalytics or OP.GG and wait for the gear to show.
-3. Click the **Diablo 4 Converter** toolbar button.
-4. **Firefox or Zen:** if you see **Allow access**, click it and accept the browser prompt.
-5. Leave **Destination** on **Maxroll**, pick a **Language** and click **Convert to Maxroll**.
-6. Read the report. Nothing is saved to Maxroll yet.
-7. Click **Approve and write to Maxroll**. You get a link to an unlisted planner. Anyone with the link can view it.
-
-**Got a direct build link?** Open it and follow the steps above. On a YouTube video, you can also choose **Paste a build link**, paste it and click **Use link**.
-
-**Found it on YouTube?** Open the video, click the extension, then click **Find builds on this page** if shown. Allow access if the browser asks. Pick your build. Nothing listed? Expand the description or scroll down until the pinned comment loads, then click **Scan again**. The extension needs a link to a supported build. It can't read gear from the video itself.
+1. Sign in to [Maxroll](https://maxroll.gg) and open a supported build in the same browser. Wait for the gear to appear. [Using a YouTube guide?](#found-the-build-on-youtube)
+2. Open **Diablo 4 Converter** from the toolbar and accept **Allow access** if shown.
+3. Choose **Maxroll**, pick a **Language** and click **Convert to Maxroll**. Check the report, including gear, skills and variants.
+4. Click **Approve and write to Maxroll** when ready. Anyone with the resulting unlisted link can view the planner.
 
 ### 5. Updating
 
@@ -106,23 +93,24 @@ Don't click **Remove** to update. Removing it, or loading it from a different fo
 
 1. Right after the failed try, click the extension, click the **gear** (Settings), go to **Report a problem** and click **Save diagnostics**.
 2. Open the file and check it before sharing. For a failed conversion it includes the extension version, source site, destination, how you opened the build, the step that failed and an error code. It leaves out build links, guide text, keys and raw error details.
-3. [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) or [**DM SFX on Discord**](https://discord.com/users/145289309199532032) (also a button beside **Save diagnostics**). Include your browser, the extension version (**0.1.12**), the message shown on screen, what you clicked, the file, and a build link if it's public.
+3. [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) or [**DM SFX on Discord**](https://discord.com/users/145289309199532032) (also beside **Save diagnostics** in Settings). Include your browser, the extension version (**0.1.12**), the message shown on screen, what you clicked, the file, and a build link if it's public.
 
 Issues are public. Leave out private links, API keys and account details, including in screenshots.
 
-The button opens SFX’s profile in a new tab. It sends no message or diagnostics automatically. Discord may require a shared server before you can message SFX, or block the message because of privacy settings. If so, open an issue instead. Never send API keys or passwords, even in a DM.
+The link opens SFX’s profile in a new tab. It sends no message or diagnostics automatically. Discord may require a shared server before you can message SFX, or block the message because of privacy settings. If so, open an issue instead. Never send API keys or passwords, even in a DM.
 
 ## Converting a build
 
-1. Open a build on **InfinityBuilds, D2Core, D4Builds, Mobalytics or OP.GG** and click **Diablo 4 Converter**. If you see **Allow access**, click it to let the extension read that site.
-2. Pick a **Destination**. Under **Language**, choose **English** or **简体中文** (Simplified Chinese). This covers the build title, variant names and notes. The planner handles its own menus and item names.
-3. Check the report before approving. Pay particular attention to gear and skill points on builds with a bunch of variants.
+Choose **English** or **简体中文** for build titles, variant names and notes. The planner controls menu and item names.
 
 ### Saving to Maxroll
 
-Sign in to Maxroll in the same browser. Click **Convert to Maxroll**, check the report, then **Approve and write to Maxroll**. You'll get a link to an unlisted planner. Anyone with that link can view it.
+[Follow the Maxroll quick start](#4-convert-your-first-build).
 
 ### Sending a draft to D2Core (experimental)
+
+<details>
+<summary>How to prepare and fill a D2Core draft</summary>
 
 Pick **D2Core draft** and click **Prepare D2Core draft**. Review the report and click **Approve D2Core draft**. That gives you a local draft. You still have to save it yourself.
 
@@ -130,7 +118,9 @@ Pick **D2Core draft** and click **Prepare D2Core draft**. Review the report and 
 2. Go back to the report tab and click **Fill blank planner**.
 3. Check your gear, skills and variants on D2Core before you save anything there.
 
-I hit a CAPTCHA testing the live planner, so I could only verify the fill on a simulated editor. If the site doesn't load or the extension can't recognize the blank form, use **Copy titles and notes by variant**. **Download draft** saves a JSON backup. I haven't confirmed D2Core can import that file.
+Automatic fill was verified on a simulated editor because the live planner presented a CAPTCHA. If the site doesn't load or the extension can't recognize the blank form, use **Copy titles and notes by variant**. **Download draft** saves a JSON backup. Direct JSON import into D2Core remains unverified.
+
+</details>
 
 ### Found the build on YouTube?
 
@@ -141,19 +131,14 @@ I hit a CAPTCHA testing the live planner, so I could only verify the fill on a s
 
 Any channel can work. You’ll need a link to a supported build. The extension can’t recreate gear from video footage, narration or a screenshot. If you still have an old report with a missing game version, reload the extension and start a fresh conversion from the video.
 
-### Make a filter from a build
-
-Pick a supported build in the sidebar, then click **Build a filter from this gear**. Choose the variant and how strict you want the filter. **Rare & up** keeps everything visible by default.
-
-Check **Build targets** and the preview. A named item uses the **Build Uniques** color even if it’s Mythic. **Check before importing** lists anything the filter couldn’t match or that still needs checking in game. If you see **General highlights only**, the code has no build-specific targets.
-
-Hit **Copy import code** for Diablo IV or **Save Loot Filter** for a text file with the same code and rules. If you got the old five-rule filter, reload the extension and make a fresh one from the build.
-
 ### Missing a translation?
 
 Open **Review untranslated passages** in the report. Enter the line number, a space and your translation on each line. Keep the numbers from the original, then click **Apply translations**. For example, if line 1 says “Endgame”, enter `1 终局`. Check the preview before saving. Common labels work locally. You can also try [on-device translation](#translate-on-this-device) where available. I haven't had someone fluent check every Chinese translation.
 
 ### 简体中文快速上手
+
+<details>
+<summary>展开中文说明</summary>
 
 打开配装页面，点击 **Diablo 4 Converter**。在 **Destination** 选择目标平台，在 **Language** 选择 **简体中文**。这会翻译配装标题、方案名称和说明。装备名称和界面语言由目标平台决定。
 
@@ -165,6 +150,8 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 - **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴配装链接。已在 Maxroll 的配装可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
 - **隐私**　默认不使用云端 AI。支持本地翻译的浏览器会显示 **Translate on this device**，首次使用可能需要下载语言包。只有勾选 **Use AI for this build** 后，才会将该构筑的数据和说明发送给 Anthropic，可能产生费用。
+
+</details>
 
 ## Just want a loot filter?
 
@@ -180,11 +167,17 @@ Mythics, Uniques, sets, Codex upgrades, Ancestrals and anything with a Greater A
 
 ![Leveling preset with clickable sample drops and label colors](loot-filter-presets.png)
 
-Want your Mythics bright pink? Click Harlequin Crest in the preview and pick a color. Switch to Farming and it'll still be pink. **Before** shows the original colors. **Reveal hidden** lets you check what you're about to hide. Click a drop to see what caught it.
+Click a sample drop to see the rule that matched it or change its color across presets. **Before** shows the original colors. Use **Reveal hidden** to check exclusions.
 
-Hit **Copy import code** and paste it into Diablo IV's loot filter menu. **Save Loot Filter** downloads a `.txt` with the code and every rule in order. I haven't verified the import in game yet, so if it gives you grief you can set it up by hand.
+Hit **Copy import code** and paste it into Diablo IV's loot filter menu. **Save Loot Filter** downloads a `.txt` with the code and every rule in order. In-game import remains unverified. Use the rule list to recreate the filter by hand if needed.
 
-**× Close** closes just the filter tab. Your other tabs stay put.
+### Make a filter from a build
+
+Pick a supported build in the sidebar, then click **Build a filter from this gear**. Choose the variant and how strict you want the filter. **Rare & up** keeps everything visible by default.
+
+Check **Build targets** and the preview. A named item uses the **Build Uniques** color even if it’s Mythic. **Check before importing** lists anything the filter couldn’t match or that still needs checking in game. If you see **General highlights only**, the code has no build-specific targets.
+
+Hit **Copy import code** for Diablo IV or **Save Loot Filter** for a text file with the same code and rules. If you got the old five-rule filter, reload the extension and make a fresh one from the build.
 
 ## Want to make your own?
 
@@ -192,40 +185,11 @@ Hit **Copy import code** and paste it into Diablo IV's loot filter menu. **Save 
 
 Click **Create a loot filter**. Start blank or play around with the starter rules. Use **Gear targets** if you just want specific slots or affixes. If you already have a build open, you can also make a filter from its gear.
 
-Say you want a legendary ring with crit chance. Pick Legendary, Ring and Critical Strike Chance. Give it a color and hit **Test match**. Click the drop to see which rule caught it.
+For a Legendary ring with Critical Strike Chance, set those three conditions, choose a color and click **Test match**.
 
 **Order matters.** The first match wins. If that ring keeps showing up in the wrong color, check what's above it.
 
 Use **Reveal hidden** before you export. The editor adds protections for Mythics, Uniques, sets, Greater Affixes, Ancestral gear and Codex upgrades when you hide things. The preview uses sample drops, so it can't show you every possible roll.
-
-## Privacy and optional AI
-
-The extension uses tab and site access to find builds, read them and save to Maxroll when you approve. Clicking **Fill blank planner** shares your draft with the D2Core page. It may ask for access to another site if you want it to look for build links on a guide page. The standalone filter editor works offline.
-
-**You can leave Claude off.** You can convert builds, make filters and use the built-in game dictionaries without a key. Reading guides and game catalogs still needs the internet. Saving to Maxroll or filling a D2Core draft requires your approval. Private windows are disabled for this extension.
-
-### Translate on this device
-
-Open **Review untranslated passages** in a report. If your browser supports the English and Simplified Chinese pair, click **Translate on this device**. The browser may need a language pack first. You can cancel, review the draft, fix a line or type it yourself. Click **Apply translations** when you're happy with it. The extension leaves uncertain lines for review and never switches to Claude on its own.
-
-This helps with guide text. Equipment and skills still use the converter's game data. Browser support varies. I’d check the manual fields first if you’re on Zen or Edge. You don't need to install Ollama or create an account.
-
-### If you want to use Claude
-
-1. Use a dedicated Anthropic key. Set a spending limit with the provider and keep the key out of screenshots and bug reports.
-2. In Settings, enter your key and click **Use for this session**. **Test key** contacts Anthropic to check access without sending a build. If you used an older beta, choose **Move to this session** to remove the saved copy and use it once you opt in, or **Remove all keys** to delete it.
-3. On the build you want, open the AI section. Check the model and limits, then tick **Use AI for this build**. Only do this for guides you’re comfortable sharing with Anthropic. Matching, translation and review may send build names, gear, skills and guide text before you approve a save. Private details in ordinary prose can still get through.
-4. The next conversion starts with AI off. The default limits of $0.50 per conversion and $10 per month are estimates. Provider charges can differ. An interrupted request can count toward your local estimate. Set either limit to zero to disable paid calls.
-
-The key lives in browser session storage. Other trusted parts of the extension can access that storage. It's safer to keep Claude off on a shared or untrusted computer. **Remove all keys** stops future requests and asks the browser to cancel any in progress. A request that reached Anthropic may still be charged. Revoke a lost or exposed key with Anthropic too.
-
-### History and bug reports
-
-Reports last for the browser session. Saved translation memory and AI answers expire after 30 days. In Settings, **Clear local history** removes those reports and cached results. It keeps your filter drafts, overrides, session key and spending totals. Downloaded files and builds you already saved online stay where you put them.
-
-In Settings, **Save diagnostics** includes the extension version and source site. Completed conversions include variant and issue counts and recognized issue codes. Failed conversions include the destination, whether you opened the build directly or followed a link, the failure stage and a recognized error code. The download omits URLs, guide text, keys and raw errors. Review it before sharing. [Report a security problem privately](https://github.com/SauzzeFeX/infinitybuilds-downloads/security/advisories/new).
-
-Each release includes `SHA256SUMS.txt`. On Windows, run `Get-FileHash .\your-download.zip -Algorithm SHA256` in PowerShell with your ZIP's filename and compare it with the matching line before unzipping.
 
 ## Import a build into LightningMod
 
@@ -260,7 +224,34 @@ If you just want the build, you’re done. For macros, open **LightningMod macro
 
 Keep execution off while you check the import. I’ve tested the codes and sharing, but haven’t run them in LightningMod. The converter and viewer never run macros. [Blizzard warns that unauthorized automation can get your account banned](https://us.forums.blizzard.com/en/d4/t/a-notice-regarding-unauthorized-game-modifying-software-in-diablo-iv/102121).
 
-Diablo IV skill artwork © Blizzard Entertainment. Spell icons sourced via [Wowhead](https://www.wowhead.com/diablo-4) and matched using [DiabloTools game data](https://github.com/DiabloTools/d4data/tree/8c3caff). This is an independent fan project.
+## Privacy and optional AI
+
+The extension uses tab and site access to find builds, read them and save to Maxroll when you approve. Clicking **Fill blank planner** shares your draft with the D2Core page. It may ask for access to another site if you want it to look for build links on a guide page. The standalone filter editor works offline.
+
+**You can leave Claude off.** You can convert builds, make filters and use the built-in game dictionaries without a key. Reading guides and game catalogs still needs the internet. Saving to Maxroll or filling a D2Core draft requires your approval. Private windows are disabled for this extension.
+
+### Translate on this device
+
+Open **Review untranslated passages** in a report. If your browser supports the English and Simplified Chinese pair, click **Translate on this device**. The browser may need a language pack first. You can cancel, review the draft, fix a line or type it yourself. Click **Apply translations** when you're happy with it. The extension leaves uncertain lines for review and never switches to Claude on its own.
+
+This helps with guide text. Equipment and skills still use the converter's game data. Browser support varies. I’d check the manual fields first if you’re on Zen or Edge. You don't need to install Ollama or create an account.
+
+### If you want to use Claude
+
+1. Use a dedicated Anthropic key. Set a spending limit with the provider and keep the key out of screenshots and bug reports.
+2. In Settings, enter your key and click **Use for this session**. **Test key** contacts Anthropic to check access without sending a build. If you used an older beta, choose **Move to this session** to remove the saved copy and use it once you opt in, or **Remove all keys** to delete it.
+3. On the build you want, open the AI section. Check the model and limits, then tick **Use AI for this build**. Only do this for guides you’re comfortable sharing with Anthropic. Matching, translation and review may send build names, gear, skills and guide text before you approve a save. Private details in ordinary prose can still get through.
+4. The next conversion starts with AI off. The default limits of $0.50 per conversion and $10 per month are estimates. Provider charges can differ. An interrupted request can count toward your local estimate. Set either limit to zero to disable paid calls.
+
+The key lives in browser session storage. Other trusted parts of the extension can access that storage. It's safer to keep Claude off on a shared or untrusted computer. **Remove all keys** stops future requests and asks the browser to cancel any in progress. A request that reached Anthropic may still be charged. Revoke a lost or exposed key with Anthropic too.
+
+### History and bug reports
+
+Reports last for the browser session. Saved translation memory and AI answers expire after 30 days. In Settings, **Clear local history** removes those reports and cached results. It keeps your filter drafts, overrides, session key and spending totals. Downloaded files and builds you already saved online stay where you put them.
+
+In Settings, **Save diagnostics** includes the extension version and source site. Completed conversions include variant and issue counts and recognized issue codes. Failed conversions include the destination, whether you opened the build directly or followed a link, the failure stage and a recognized error code. The download omits URLs, guide text, keys and raw errors. Review it before sharing. [Report a security problem privately](https://github.com/SauzzeFeX/infinitybuilds-downloads/security/advisories/new).
+
+Each release includes `SHA256SUMS.txt`. On Windows, run `Get-FileHash .\your-download.zip -Algorithm SHA256` in PowerShell with your ZIP's filename and compare it with the matching line before unzipping.
 
 ## Patch notes
 
@@ -269,6 +260,9 @@ Diablo IV skill artwork © Blizzard Entertainment. Spell icons sourced via [Wowh
 - The sidebar and Settings now check for newer beta and stable releases when you open them, at most once every 12 hours. The notice shows both versions, the ZIP for your browser, update instructions and release notes.
 - In **Settings → Updates**, choose **Check for updates** or turn off automatic checks. **Dismiss this version** hides just that release. You can bring it back with a manual check.
 - Downloads start only when you click. Save your drafts, replace the files and reload the extension yourself. **Coming from Beta 12 or earlier?** Download Beta 13 once to get the new checker.
+
+<details>
+<summary>Older release notes (Beta 3 to Beta 12)</summary>
 
 ### [0.1.11 · Beta 12](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.11-beta.12) · December 19, 2026
 
@@ -343,6 +337,8 @@ Tested offline in headless Chromium, Firefox 146.0.1 and Zen 1.27.1b with the ex
 
 Renamed the extension **Diablo 4 Converter**. Added English and Simplified Chinese build text, experimental D2Core drafts and support for Mobalytics tier-list links.
 
+</details>
+
 [All releases and downloads](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases)
 
 ## Found something weird?
@@ -354,3 +350,7 @@ For a failed conversion, [check what to share and how to contact SFX](#still-stu
 Issues are public. Please keep private planner links, API keys and account info out of them.
 
 This repo is for downloads and bug reports. The Source code links GitHub adds to releases just contain the README, screenshots and public macro preview.
+
+---
+
+<sub>Diablo IV skill artwork © Blizzard Entertainment. Spell icons sourced via <a href="https://www.wowhead.com/diablo-4">Wowhead</a> and matched using <a href="https://github.com/DiabloTools/d4data/tree/8c3caff">DiabloTools game data</a>. This is an independent fan project.</sub>
