@@ -10,11 +10,13 @@ I also wanted to mess with my loot filter without having to open the game. You c
 
 ## Grab the beta
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.9-beta.10/infinitybuilds-converter-chrome-0.1.9.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.9-beta.10/infinitybuilds-converter-firefox-0.1.9.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.9-beta.10/infinitybuilds-converter-edge-0.1.9.zip) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.9-beta.10)
+**0.1.10 · Beta 11** · December 19, 2026
+
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.10-beta.11/infinitybuilds-converter-chrome-0.1.10.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.10-beta.11/infinitybuilds-converter-firefox-0.1.10.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.10-beta.11/infinitybuilds-converter-edge-0.1.10.zip) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.10-beta.11/SHA256SUMS.txt) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.10-beta.11)
 
 For desktop browsers. [See what changed in this update](#patch-notes).
 
-**Updating from an earlier beta?** Save your filter and copy any macro draft, then unzip the update into the same folder. Click **Reload** in `chrome://extensions`, `edge://extensions` or `about:debugging#/runtime/this-firefox` for Zen and Firefox. If the temporary add-on's gone, load it again using the steps below. Reopen the sidebar, reports and filter tabs. If you used InfinityBuilds Converter, this is the same extension with a new name.
+**Updating from an earlier beta?** Save a copy of your filter and any macro draft. Unzip the new ZIP into the same extension folder and replace the old files. Click **Reload** in `chrome://extensions`, `edge://extensions` or `about:debugging#/runtime/this-firefox`. If the temporary add-on is gone in Zen or Firefox, load `manifest.json` again. Reopen the sidebar and any reports or filter tabs you were using. If you used InfinityBuilds Converter, this is the same extension with a new name.
 
 **Chrome or Edge**
 
@@ -140,7 +142,7 @@ The key lives in browser session storage. Other trusted parts of the extension c
 
 Reports last for the browser session. Saved translation memory and AI answers expire after 30 days. In Settings, **Clear local history** removes those reports and cached results. It keeps your filter drafts, overrides, session key and spending totals. Downloaded files and builds you already saved online stay where you put them.
 
-**Save diagnostics** gives you the version, site, variant and issue counts and recognized issue codes. Read it before sharing. Please keep keys, raw captures, personal data and private planner links out of public issues. [Report a security problem privately](https://github.com/SauzzeFeX/infinitybuilds-downloads/security/advisories/new).
+In Settings, **Save diagnostics** includes the extension version and source site. Completed conversions include variant and issue counts and recognized issue codes. Failed conversions include the destination, whether you opened the build directly or followed a link, the failure stage and a recognized error code. The download omits URLs, guide text, keys and raw errors. Review it before sharing. [Report a security problem privately](https://github.com/SauzzeFeX/infinitybuilds-downloads/security/advisories/new).
 
 Each release includes `SHA256SUMS.txt`. On Windows, run `Get-FileHash .\your-download.zip -Algorithm SHA256` in PowerShell with your ZIP's filename and compare it with the matching line before unzipping.
 
@@ -180,6 +182,16 @@ Keep execution off while you check the import. I’ve tested the codes and shari
 Diablo IV skill artwork © Blizzard Entertainment. Spell icons sourced via [Wowhead](https://www.wowhead.com/diablo-4) and matched using [DiabloTools game data](https://github.com/DiabloTools/d4data/tree/8c3caff). This is an independent fan project.
 
 ## Patch notes
+
+### [0.1.10 · Beta 11](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.10-beta.11) · December 19, 2026
+
+- Direct conversions and conversions started from a guide now show the same message for recognized errors such as missing builds, private builds and verification checks. The panel also tells you whether it couldn't load the linked page, read the build, prepare the conversion or open the report.
+- Fixed a case where opening a different D2Core or D4Builds build through the site's own navigation could leave the converter checking the previous page address.
+- Firefox and Zen now wait for the linked page to replace the initial blank tab before reading a build. Opening the panel during page load no longer starts duplicate readers.
+- Choosing another build in a guide clears the previous build’s error.
+- **Save diagnostics** in Settings now works after a failed conversion. It includes the extension version, source site, destination, how you opened the build, the failure stage and a recognized code. The file omits URLs, guide text, keys and raw errors.
+
+Tested offline in headless Chromium, Firefox 146.0.1 and Zen 1.27.1b with the extension loaded. Checks covered direct and linked builds, navigation, retries, diagnostics, draft conversion, loot filters and macro exports. Live sites, planner saves, in-game imports and the specific reported build remain unverified.
 
 ### [0.1.9 · Beta 10](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.9-beta.10) · December 15, 2026
 
@@ -244,6 +256,8 @@ Renamed the extension **Diablo 4 Converter**. Added English and Simplified Chine
 ## Found something weird?
 
 [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) with your browser, a public build link if you have one, the variant and what went wrong. “My boots disappeared on the second variant” gives me a lot more to go on than “it's broken” lol.
+
+If a conversion failed, include the message you saw and the file from **Save diagnostics** in Settings. If the build tab asks you to pass a verification check, finish it there and click **Try again**.
 
 Issues are public. Please keep private planner links, API keys and account info out of them.
 
