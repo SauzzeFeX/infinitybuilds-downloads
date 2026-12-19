@@ -81,7 +81,7 @@ Starting with Beta 13, open the sidebar or **Settings → Updates**. If a newer 
 
 **Check for updates** works even with **Automatically check for updates** turned off. Automatic checks run at most once every 12 hours when you open the sidebar or Settings. Manual checks reuse results for one minute. **Dismiss this version** hides only that release. Check manually to show it again. If GitHub is unavailable, keep using the converter and try again later.
 
-The check reads GitHub’s public list of beta and stable releases. GitHub sees normal request details such as your IP address. The converter sends no build links, keys, account details, cookies or installed version. It keeps the result and your preferences in local extension storage. Nothing downloads, installs or reloads automatically.
+The check reads GitHub’s public list of beta and stable releases. GitHub receives your IP address and the browser’s `Origin` header, which includes an extension ID that can be specific to your installation. The converter sends no build links, keys, account details, cookies or installed version. It keeps the result and your preferences in local extension storage. Nothing downloads, installs or reloads automatically.
 
 1. Save a copy of your loot filter and any macro draft.
 2. Extract the new ZIP to the **same** `Diablo4Converter` folder and choose **Replace the files** when Windows asks.
