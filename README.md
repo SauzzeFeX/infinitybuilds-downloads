@@ -10,26 +10,99 @@ I also wanted to mess with my loot filter without having to open the game. You c
 
 ## Grab the beta
 
-**0.1.10 · Beta 11** · December 19, 2026
+**0.1.11 · Beta 12** · December 19, 2026
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.10-beta.11/infinitybuilds-converter-chrome-0.1.10.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.10-beta.11/infinitybuilds-converter-firefox-0.1.10.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.10-beta.11/infinitybuilds-converter-edge-0.1.10.zip) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.10-beta.11/SHA256SUMS.txt) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.10-beta.11)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.11-beta.12/infinitybuilds-converter-chrome-0.1.11.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.11-beta.12/infinitybuilds-converter-firefox-0.1.11.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.11-beta.12/infinitybuilds-converter-edge-0.1.11.zip) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.11-beta.12/SHA256SUMS.txt) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.11-beta.12)
 
 For desktop browsers. [See what changed in this update](#patch-notes).
 
-**Updating from an earlier beta?** Save a copy of your filter and any macro draft. Unzip the new ZIP into the same extension folder and replace the old files. Click **Reload** in `chrome://extensions`, `edge://extensions` or `about:debugging#/runtime/this-firefox`. If the temporary add-on is gone in Zen or Firefox, load `manifest.json` again. Reopen the sidebar and any reports or filter tabs you were using. If you used InfinityBuilds Converter, this is the same extension with a new name.
+## Setup guide (start here)
+
+You need a desktop computer with Chrome, Edge, Firefox (128 or newer) or Zen. The unzip steps below are for Windows.
+
+### 1. Download the right ZIP
+
+Open the [0.1.11 · Beta 12 release page](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.11-beta.12), scroll to **Assets** and click one file.
+
+| Your browser | Download this |
+|---|---|
+| Chrome | `infinitybuilds-converter-chrome-0.1.11.zip` |
+| Edge | `infinitybuilds-converter-edge-0.1.11.zip` |
+| Firefox or Zen | `infinitybuilds-converter-firefox-0.1.11.zip` |
+
+Do **not** pick **Source code (zip)** or **Source code (tar.gz)**, and don't use the green **Code** button. Those don't contain the extension. `SHA256SUMS.txt` is an optional download check.
+
+### 2. Unzip it
+
+1. In your Downloads folder, right-click the ZIP and choose **Extract All**. Double-clicking to look inside is not enough.
+2. In the box that opens, click **Browse** and pick a place you won't clean out, such as Documents. Make a new folder there named `Diablo4Converter`, select it and click **Extract**.
+3. Open `Diablo4Converter`. You should see `manifest.json` straight away, along with other files. This is your **extension folder**.
+
+Only see `manifest`, with type **JSON File**? That's the right file. Windows is hiding the `.json` ending. To show endings, use **View → Show → File name extensions** (Windows 11) or **View → File name extensions** (Windows 10).
+
+### 3. Load it
 
 **Chrome or Edge**
 
-1. Unzip the download somewhere you're going to leave it. I wouldn't put it in a folder you regularly clear out.
-2. Open `chrome://extensions` or `edge://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and pick the folder with `manifest.json` in it. Pin the extension so you can find it again.
+1. Type `chrome://extensions` (Edge: `edge://extensions`) in the address bar and press Enter.
+2. Turn on **Developer mode**.
+3. Click **Load unpacked**. Click the `Diablo4Converter` folder once, then click **Select Folder**. Pick the folder, not a file. The window may look empty inside the folder. That's normal.
+4. Pin **Diablo 4 Converter** from the puzzle piece menu so you can find it.
 
-**Zen or Firefox**
+**Firefox or Zen**
 
-1. Unzip the download and open `about:debugging#/runtime/this-firefox`.
-2. Click **Load Temporary Add-on** and select `manifest.json` in the folder you just unzipped.
+1. Type `about:debugging#/runtime/this-firefox` in the address bar and press Enter.
+2. Click **Load Temporary Add-on**.
+3. Open `Diablo4Converter` and select the **file** `manifest.json`.
 
-Yeah, temporary means you'll have to load it again when you restart the browser. Save a copy of any filter you care about.
+This is a temporary add-on. **After you close and reopen the browser, do these three steps again.** You don't need to download or unzip again. Save a copy of any loot filter you care about.
+
+Private and incognito windows aren't supported.
+
+### 4. Convert your first build
+
+1. Sign in to [maxroll.gg](https://maxroll.gg) in the same browser.
+2. Open one build on InfinityBuilds, D2Core, D4Builds, Mobalytics or OP.GG and wait for the gear to show.
+3. Click the **Diablo 4 Converter** toolbar button.
+4. **Firefox or Zen:** if you see **Allow access**, click it and accept the browser prompt.
+5. Leave **Destination** on **Maxroll**, pick a **Language** and click **Convert to Maxroll**.
+6. Read the report. Nothing is saved to Maxroll yet.
+7. Click **Approve and write to Maxroll**. You get a link to an unlisted planner. Anyone with the link can view it.
+
+**Got a direct build link?** Open it and follow the steps above. On a YouTube video, you can also choose **Paste a build link**, paste it and click **Use link**.
+
+**Found it on YouTube?** Open the video, click the extension, then click **Find builds on this page** if shown. Allow access if the browser asks. Pick your build. Nothing listed? Expand the description or scroll down until the pinned comment loads, then click **Scan again**. The extension needs a link to a supported build. It can't read gear from the video itself.
+
+### 5. Updating
+
+1. Save a copy of your loot filter and any macro draft.
+2. Extract the new ZIP to the **same** `Diablo4Converter` folder and choose **Replace the files** when Windows asks.
+3. Chrome or Edge: open the extensions page and click **Reload** on Diablo 4 Converter. Firefox or Zen: on the `about:debugging` page, click the **Reload** button under Diablo 4 Converter. If it's not listed, load `manifest.json` again.
+4. Close and reopen the sidebar and any converter tabs.
+
+Don't click **Remove** to update. Removing it, or loading it from a different folder, can leave you without your saved drafts and settings.
+
+### Troubleshooting
+
+| Problem | Try this |
+|---|---|
+| "Manifest file is missing" or you can't find `manifest.json` | Check that you downloaded from **Assets**, not **Source code**, and used **Extract All**. Pick the folder that directly holds `manifest.json`. |
+| Can't find the button | Open the puzzle piece menu. Check the extension is turned on. In Firefox or Zen, load it again. |
+| Extension says it was updated or reloaded | Close that page, reload the build page and start again. |
+| **Allow access** keeps appearing | Click it and accept the browser prompt. |
+| The build won't read | Wait until the gear shows. Finish any captcha or "verify you are human" check in the build tab. Click **Try again**. Still stuck? Reload the build page and start again. |
+| "Not found or was deleted" or "is private" | Open the build link yourself and check that it still exists and you can see it. |
+| Maxroll save fails | Sign in to maxroll.gg in the same browser, then try again. |
+
+### Still stuck? Send safe details
+
+1. Right after the failed try, click the extension, click the **gear** (Settings), go to **Report a problem** and click **Save diagnostics**.
+2. Open the file and check it before sharing. For a failed conversion it includes the extension version, source site, destination, how you opened the build, the step that failed and an error code. It leaves out build links, guide text, keys and raw error details.
+3. [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) or [**DM SFX on Discord**](https://discord.com/users/145289309199532032) (also a button beside **Save diagnostics**). Include your browser, the extension version (**0.1.11**), the message shown on screen, what you clicked, the file, and a build link if it's public.
+
+Issues are public. Leave out private links, API keys and account details, including in screenshots.
+
+The button opens SFX’s profile in a new tab. It sends no message or diagnostics automatically. Discord may require a shared server before you can message SFX, or block the message because of privacy settings. If so, open an issue instead. Never send API keys or passwords, even in a DM.
 
 ## Converting a build
 
@@ -183,6 +256,11 @@ Diablo IV skill artwork © Blizzard Entertainment. Spell icons sourced via [Wowh
 
 ## Patch notes
 
+### [0.1.11 · Beta 12](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.11-beta.12) · December 19, 2026
+
+- In **Settings → Report a problem**, click **DM SFX on Discord** beside **Save diagnostics** to open SFX’s profile in a new tab. You choose what to send. The extension sends no message or file and requests no new permissions. Messaging may require a shared server or depend on privacy settings.
+- The [setup guide](#setup-guide-start-here) walks you through choosing the right ZIP, loading the extension, converting your first build and updating without losing your drafts.
+
 ### [0.1.10 · Beta 11](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.10-beta.11) · December 19, 2026
 
 - Direct conversions and conversions started from a guide now show the same message for recognized errors such as missing builds, private builds and verification checks. The panel also tells you whether it couldn't load the linked page, read the build, prepare the conversion or open the report.
@@ -257,7 +335,7 @@ Renamed the extension **Diablo 4 Converter**. Added English and Simplified Chine
 
 [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) with your browser, a public build link if you have one, the variant and what went wrong. “My boots disappeared on the second variant” gives me a lot more to go on than “it's broken” lol.
 
-If a conversion failed, include the message you saw and the file from **Save diagnostics** in Settings. If the build tab asks you to pass a verification check, finish it there and click **Try again**.
+For a failed conversion, [check what to share and how to contact SFX](#still-stuck-send-safe-details). If the build tab asks you to pass a verification check, finish it there and click **Try again**.
 
 Issues are public. Please keep private planner links, API keys and account info out of them.
 
