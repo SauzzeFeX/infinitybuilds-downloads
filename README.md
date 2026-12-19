@@ -1,5 +1,7 @@
 # Diablo 4 Converter
 
+[Setup guide](#setup-guide-start-here) · [Troubleshooting](#troubleshooting)
+
 I got tired of finding a D4 build I wanted to try and then having to sit there and remake the whole damn thing in Maxroll. So I made a browser extension lol.
 
 It reads builds from **InfinityBuilds, D2Core, D4Builds, Mobalytics and OP.GG**. You get to see what carries over, what ends up in the notes and what's missing before you save anything to Maxroll. You can also prep a D2Core draft and choose English or Simplified Chinese for the build text.
