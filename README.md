@@ -12,9 +12,9 @@ I also wanted to mess with my loot filter without having to open the game. You c
 
 ## Grab the beta
 
-**0.1.11 · Beta 12** · December 19, 2026
+**0.1.12 · Beta 13** · December 19, 2026
 
-[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.11-beta.12/infinitybuilds-converter-chrome-0.1.11.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.11-beta.12/infinitybuilds-converter-firefox-0.1.11.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.11-beta.12/infinitybuilds-converter-edge-0.1.11.zip) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.11-beta.12/SHA256SUMS.txt) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.11-beta.12)
+[Chrome](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-chrome-0.1.12.zip) · [Zen / Firefox](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-firefox-0.1.12.zip) · [Edge](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-edge-0.1.12.zip) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/SHA256SUMS.txt) · [Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13)
 
 For desktop browsers. [See what changed in this update](#patch-notes).
 
@@ -24,13 +24,13 @@ You need a desktop computer with Chrome, Edge, Firefox (128 or newer) or Zen. Th
 
 ### 1. Download the right ZIP
 
-Open the [0.1.11 · Beta 12 release page](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.11-beta.12), scroll to **Assets** and click one file.
+Open the [0.1.12 · Beta 13 release page](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13), scroll to **Assets** and click one file.
 
 | Your browser | Download this |
 |---|---|
-| Chrome | `infinitybuilds-converter-chrome-0.1.11.zip` |
-| Edge | `infinitybuilds-converter-edge-0.1.11.zip` |
-| Firefox or Zen | `infinitybuilds-converter-firefox-0.1.11.zip` |
+| Chrome | `infinitybuilds-converter-chrome-0.1.12.zip` |
+| Edge | `infinitybuilds-converter-edge-0.1.12.zip` |
+| Firefox or Zen | `infinitybuilds-converter-firefox-0.1.12.zip` |
 
 Do **not** pick **Source code (zip)** or **Source code (tar.gz)**, and don't use the green **Code** button. Those don't contain the extension. `SHA256SUMS.txt` is an optional download check.
 
@@ -77,6 +77,12 @@ Private and incognito windows aren't supported.
 
 ### 5. Updating
 
+Starting with Beta 13, open the sidebar or **Settings → Updates**. If a newer version is available, click **Download Chrome ZIP**, **Download Edge ZIP** or **Download Firefox / Zen ZIP**. The extension picks the file for you. On an older version, use the download links above.
+
+**Check for updates** works even with **Automatically check for updates** turned off. Automatic checks run at most once every 12 hours when you open the sidebar or Settings. Manual checks reuse results for one minute. **Dismiss this version** hides only that release. Check manually to show it again. If GitHub is unavailable, keep using the converter and try again later.
+
+The check reads GitHub’s public list of beta and stable releases. GitHub sees normal request details such as your IP address. The converter sends no build links, keys, account details, cookies or installed version. It keeps the result and your preferences in local extension storage. Nothing downloads, installs or reloads automatically.
+
 1. Save a copy of your loot filter and any macro draft.
 2. Extract the new ZIP to the **same** `Diablo4Converter` folder and choose **Replace the files** when Windows asks.
 3. Chrome or Edge: open the extensions page and click **Reload** on Diablo 4 Converter. Firefox or Zen: on the `about:debugging` page, click the **Reload** button under Diablo 4 Converter. If it's not listed, load `manifest.json` again.
@@ -100,7 +106,7 @@ Don't click **Remove** to update. Removing it, or loading it from a different fo
 
 1. Right after the failed try, click the extension, click the **gear** (Settings), go to **Report a problem** and click **Save diagnostics**.
 2. Open the file and check it before sharing. For a failed conversion it includes the extension version, source site, destination, how you opened the build, the step that failed and an error code. It leaves out build links, guide text, keys and raw error details.
-3. [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) or [**DM SFX on Discord**](https://discord.com/users/145289309199532032) (also a button beside **Save diagnostics**). Include your browser, the extension version (**0.1.11**), the message shown on screen, what you clicked, the file, and a build link if it's public.
+3. [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) or [**DM SFX on Discord**](https://discord.com/users/145289309199532032) (also a button beside **Save diagnostics**). Include your browser, the extension version (**0.1.12**), the message shown on screen, what you clicked, the file, and a build link if it's public.
 
 Issues are public. Leave out private links, API keys and account details, including in screenshots.
 
@@ -257,6 +263,12 @@ Keep execution off while you check the import. I’ve tested the codes and shari
 Diablo IV skill artwork © Blizzard Entertainment. Spell icons sourced via [Wowhead](https://www.wowhead.com/diablo-4) and matched using [DiabloTools game data](https://github.com/DiabloTools/d4data/tree/8c3caff). This is an independent fan project.
 
 ## Patch notes
+
+### [0.1.12 · Beta 13](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13) · December 19, 2026
+
+- The sidebar and Settings now check for newer beta and stable releases when you open them, at most once every 12 hours. The notice shows both versions, the ZIP for your browser, update instructions and release notes.
+- In **Settings → Updates**, choose **Check for updates** or turn off automatic checks. **Dismiss this version** hides just that release. You can bring it back with a manual check.
+- Downloads start only when you click. Save your drafts, replace the files and reload the extension yourself. **Coming from Beta 12 or earlier?** Download Beta 13 once to get the new checker.
 
 ### [0.1.11 · Beta 12](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.11-beta.12) · December 19, 2026
 
