@@ -140,14 +140,14 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 <details>
 <summary>展开中文说明</summary>
 
-打开配装页面，点击 **Diablo 4 Converter**。在 **Destination** 选择目标平台，在 **Language** 选择 **简体中文**。这会翻译配装标题、方案名称和说明。装备名称和界面语言由目标平台决定。
+打开构筑页面，点击 **Diablo 4 Converter**。在 **Destination** 选择目标平台，在 **Language** 选择 **简体中文**。这会翻译构筑标题、变体名称和说明。装备名称和界面语言由目标平台决定。
 
-- **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看配装。
+- **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看构筑。
 - **D2Core（暗黑核）**　选择 **D2Core draft**，点 **Prepare D2Core draft**，核对后点 **Approve D2Core draft**。点 **Open D2Core**，新建同职业、同赛季的空白方案，回到报告页点 **Fill blank planner**。请在暗黑核核对并手动保存。自动填入仍在测试中，若无法使用，可按方案复制标题和说明。JSON 文件仅供本地备份。
-- **导入 LightningMod 配装**　保存到 Maxroll 后点击 **Copy LightningMod build link**。在 LightningMod 按 **F2**，打开 **PLANNER+BUILDS**，粘贴链接并导入，再选配装方案。使用暗黑核时请先手动保存。扩展只会复制能核实的公开配装链接。[查看官方说明](https://www.d4hud.com/help/zhcn/topics/BuildHighlight.htm)。
-- **LightningMod 宏**　展开 **LightningMod macro generator**，选择方案，点 **Use suggestions** 或自行选择技能。**Toggle** 用按键开关，**Automatic** 在满足条件时自动执行。点 **Set keybind** 后按下新键，按 Esc 取消。位移技能默认手动。核对后将 **Copy T4M2 code** 的内容粘贴到宏导入界面。**Copy Discord link** 用于分享预览。请先关闭执行功能再检查导入结果。未经授权的自动化操作可能导致封号。
-- **生成过滤器**　选好配装后，点击 **Build a filter from this gear**，选择配装方案。在 **Build targets** 查看匹配的装备和词缀数量。导入前请展开 **Check before importing**，检查遗漏或尚未在游戏中验证的词缀。
-- **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴配装链接。已在 Maxroll 的配装可以在 **On Maxroll** 里直接打开。
+- **导入 LightningMod 构筑**　保存到 Maxroll 后点击 **Copy LightningMod build link**。在 LightningMod 按 **F2**，打开 **PLANNER+BUILDS**，粘贴链接并导入，再选构筑变体。使用暗黑核时请先手动保存。扩展只会复制能核实的公开构筑链接。[查看官方说明](https://www.d4hud.com/help/zhcn/topics/BuildHighlight.htm)。
+- **LightningMod 宏**　展开 **LightningMod macro generator**，选择构筑变体，点 **Use suggestions** 或自行选择技能。**Toggle** 用按键开关，**Automatic** 在满足条件时自动执行。点 **Set keybind** 后按下新键，按 Esc 取消。位移技能默认手动。核对后将 **Copy T4M2 code** 的内容粘贴到宏导入界面。**Copy Discord link** 用于分享预览。请先关闭执行功能再检查导入结果。未经授权的自动化操作可能导致封号。
+- **生成过滤器**　选好构筑后，点击 **Build a filter from this gear**，选择构筑变体。在 **Build targets** 查看匹配的装备和词缀数量。导入前请展开 **Check before importing**，检查遗漏或尚未在游戏中验证的词缀。
+- **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴构筑链接。已在 Maxroll 的构筑可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
 - **隐私**　默认不使用云端 AI。支持本地翻译的浏览器会显示 **Translate on this device**，首次使用可能需要下载语言包。只有勾选 **Use AI for this build** 后，才会将该构筑的数据和说明发送给 Anthropic，可能产生费用。
 
