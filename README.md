@@ -8,15 +8,15 @@ Review builds from InfinityBuilds, D2Core, D4Builds, Mobalytics and OP.GG before
 
 ## Grab the beta
 
-**0.1.12 · Beta 13** · December 19, 2026 · Desktop browsers
+**0.1.13 · Beta 14** · December 22, 2026 · Desktop browsers
 
 | Your browser | Download this |
 |---|---|
-| Chrome | [`infinitybuilds-converter-chrome-0.1.12.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-chrome-0.1.12.zip) |
-| Edge | [`infinitybuilds-converter-edge-0.1.12.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-edge-0.1.12.zip) |
-| Firefox or Zen | [`infinitybuilds-converter-firefox-0.1.12.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/infinitybuilds-converter-firefox-0.1.12.zip) |
+| Chrome | [`infinitybuilds-converter-chrome-0.1.13.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.13-beta.14/infinitybuilds-converter-chrome-0.1.13.zip) |
+| Edge | [`infinitybuilds-converter-edge-0.1.13.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.13-beta.14/infinitybuilds-converter-edge-0.1.13.zip) |
+| Firefox or Zen | [`infinitybuilds-converter-firefox-0.1.13.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.13-beta.14/infinitybuilds-converter-firefox-0.1.13.zip) |
 
-[Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.12-beta.13/SHA256SUMS.txt) · [What changed](#patch-notes)
+[Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.13-beta.14) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.13-beta.14/SHA256SUMS.txt) · [What changed](#patch-notes)
 
 ## Setup guide (start here)
 
@@ -24,7 +24,7 @@ You need a desktop computer with Chrome, Edge, Firefox (128 or newer) or Zen. Th
 
 ### 1. Download the right ZIP
 
-Click your browser's file in [Grab the beta](#grab-the-beta), or open the [0.1.12 · Beta 13 release page](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13), scroll to **Assets** and click it.
+Click your browser's file in [Grab the beta](#grab-the-beta), or open the [0.1.13 · Beta 14 release page](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.13-beta.14), scroll to **Assets** and click it.
 
 Do **not** pick **Source code (zip)** or **Source code (tar.gz)**, and don't use the green **Code** button. Those don't contain the extension. `SHA256SUMS.txt` is an optional download check.
 
@@ -93,7 +93,7 @@ Don't click **Remove** to update. Removing it, or loading it from a different fo
 
 1. Right after the failed try, click the extension, click the **gear** (Settings), go to **Report a problem** and click **Save diagnostics**.
 2. Open the file and check it before sharing. For a failed conversion it includes the extension version, source site, destination, how you opened the build, the step that failed and an error code. It leaves out build links, guide text, keys and raw error details.
-3. [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) or [**DM SFX on Discord**](https://discord.com/users/145289309199532032) (also beside **Save diagnostics** in Settings). Include your browser, the extension version (**0.1.12**), the message shown on screen, what you clicked, the file, and a build link if it's public.
+3. [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) or [**DM SFX on Discord**](https://discord.com/users/145289309199532032) (also beside **Save diagnostics** in Settings). Include your browser, the extension version (**0.1.13**), the message shown on screen, what you clicked, the file, and a build link if it's public.
 
 Issues are public. Leave out private links, API keys and account details, including in screenshots.
 
@@ -255,14 +255,19 @@ Each release includes `SHA256SUMS.txt`. On Windows, run `Get-FileHash .\your-dow
 
 ## Patch notes
 
+### [0.1.13 · Beta 14](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.13-beta.14) · December 22, 2026
+
+- Fixed Mobalytics builds opened from a creator’s profile page (`/profile/<name>/builds/...`). They failed with "No build data found".
+- Mobalytics daggers now stay daggers. Some were converted to a different weapon type.
+
+<details>
+<summary>Older release notes (Beta 3 to Beta 13)</summary>
+
 ### [0.1.12 · Beta 13](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.12-beta.13) · December 19, 2026
 
 - The sidebar and Settings now check for newer beta and stable releases when you open them, at most once every 12 hours. The notice shows both versions, the ZIP for your browser, update instructions and release notes.
 - In **Settings → Updates**, choose **Check for updates** or turn off automatic checks. **Dismiss this version** hides just that release. You can bring it back with a manual check.
 - Downloads start only when you click. Save your drafts, replace the files and reload the extension yourself. **Coming from Beta 12 or earlier?** Download Beta 13 once to get the new checker.
-
-<details>
-<summary>Older release notes (Beta 3 to Beta 12)</summary>
 
 ### [0.1.11 · Beta 12](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.11-beta.12) · December 19, 2026
 
