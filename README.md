@@ -8,15 +8,15 @@ Review builds from InfinityBuilds, D2Core, D4Builds, Mobalytics and OP.GG before
 
 ## Grab the beta
 
-**0.1.14 · Beta 15** · December 23, 2026 · Desktop browsers
+**0.1.15 · Beta 16** · December 24, 2026 · Desktop browsers
 
 | Your browser | Download this |
 |---|---|
-| Chrome | [`infinitybuilds-converter-chrome-0.1.14.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.14-beta.15/infinitybuilds-converter-chrome-0.1.14.zip) |
-| Edge | [`infinitybuilds-converter-edge-0.1.14.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.14-beta.15/infinitybuilds-converter-edge-0.1.14.zip) |
-| Firefox or Zen | [`infinitybuilds-converter-firefox-0.1.14.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.14-beta.15/infinitybuilds-converter-firefox-0.1.14.zip) |
+| Chrome | [`infinitybuilds-converter-chrome-0.1.15.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.15-beta.16/infinitybuilds-converter-chrome-0.1.15.zip) |
+| Edge | [`infinitybuilds-converter-edge-0.1.15.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.15-beta.16/infinitybuilds-converter-edge-0.1.15.zip) |
+| Firefox or Zen | [`infinitybuilds-converter-firefox-0.1.15.zip`](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.15-beta.16/infinitybuilds-converter-firefox-0.1.15.zip) |
 
-[Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.14-beta.15) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.14-beta.15/SHA256SUMS.txt) · [What changed](#patch-notes)
+[Release notes](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.15-beta.16) · [SHA256SUMS.txt](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/download/v0.1.15-beta.16/SHA256SUMS.txt) · [What changed](#patch-notes)
 
 ## Setup guide (start here)
 
@@ -24,7 +24,7 @@ You need a desktop computer with Chrome, Edge, Firefox (128 or newer) or Zen. Th
 
 ### 1. Download the right ZIP
 
-Click your browser's file in [Grab the beta](#grab-the-beta), or open the [0.1.14 · Beta 15 release page](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.14-beta.15), scroll to **Assets** and click it.
+Click your browser's file in [Grab the beta](#grab-the-beta), or open the [0.1.15 · Beta 16 release page](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.15-beta.16), scroll to **Assets** and click it.
 
 Do **not** pick **Source code (zip)** or **Source code (tar.gz)**, and don't use the green **Code** button. Those don't contain the extension. `SHA256SUMS.txt` is an optional download check.
 
@@ -93,7 +93,7 @@ Don't click **Remove** to update. Removing it, or loading it from a different fo
 
 1. Right after the failed try, click the extension, click the **gear** (Settings), go to **Report a problem** and click **Save diagnostics**.
 2. Open the file and check it before sharing. For a failed conversion it includes the extension version, source site, destination, how you opened the build, the step that failed and an error code. It leaves out build links, guide text, keys and raw error details.
-3. [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) or [**DM SFX on Discord**](https://discord.com/users/145289309199532032) (also beside **Save diagnostics** in Settings). Include your browser, the extension version (**0.1.14**), the message shown on screen, what you clicked, the file, and a build link if it's public.
+3. [Open an issue](https://github.com/SauzzeFeX/infinitybuilds-downloads/issues/new) or [**DM SFX on Discord**](https://discord.com/users/145289309199532032) (also beside **Save diagnostics** in Settings). Include your browser, the extension version (**0.1.15**), the message shown on screen, what you clicked, the file, and a build link if it's public.
 
 Issues are public. Leave out private links, API keys and account details, including in screenshots.
 
@@ -145,7 +145,7 @@ Open **Review untranslated passages** in the report. Enter the line number, a sp
 - **Maxroll**　先登录，再点 **Convert to Maxroll**。核对报告后点 **Approve and write to Maxroll**。获得链接的任何人都能查看构筑。
 - **D2Core（暗黑核）**　选择 **D2Core draft**，点 **Prepare D2Core draft**，核对后点 **Approve D2Core draft**。点 **Open D2Core**，新建同职业、同赛季的空白方案，回到报告页点 **Fill blank planner**。请在暗黑核核对并手动保存。自动填入仍在测试中，若无法使用，可按方案复制标题和说明。JSON 文件仅供本地备份。
 - **导入 LightningMod 构筑**　保存到 Maxroll 后点击 **Copy LightningMod build link**。在 LightningMod 按 **F2**，打开 **PLANNER+BUILDS**，粘贴链接并导入，再选构筑变体。使用暗黑核时请先手动保存。扩展只会复制能核实的公开构筑链接。[查看官方说明](https://www.d4hud.com/help/zhcn/topics/BuildHighlight.htm)。
-- **LightningMod 宏**　展开 **LightningMod macro generator**，选择构筑变体，点 **Use suggestions** 或自行选择技能。**Toggle** 用按键开关，**Automatic** 在满足条件时自动执行。点 **Set keybind** 后按下新键，按 Esc 取消。位移技能默认手动。核对后将 **Copy T4M2 code** 的内容粘贴到宏导入界面。**Copy Discord link** 用于分享预览。请先关闭执行功能再检查导入结果。未经授权的自动化操作可能导致封号。
+- **LightningMod 宏**　展开 **LightningMod macro generator**，选择构筑变体，点 **Use suggestions** 或自行选择技能。部分配装会显示 **Use one-key rotation**，按住 **V** 即可循环施放。**Toggle** 用按键开关，**Automatic** 在满足条件时自动执行。点 **Set keybind** 后按下新键，按 Esc 取消。位移技能默认手动。核对后将 **Copy T4M2 code** 的内容粘贴到宏导入界面。**Copy Discord link** 用于分享预览。请先关闭执行功能再检查导入结果，确认后重新开启 **Execute Macros**。未经授权的自动化操作可能导致封号。
 - **生成过滤器**　选好构筑后，点击 **Build a filter from this gear**，选择构筑变体。在 **Build targets** 查看匹配的装备和词缀数量。导入前请展开 **Check before importing**，检查遗漏或尚未在游戏中验证的词缀。
 - **YouTube**　打开视频后可扫描简介、视频作者的评论和置顶评论。未找到链接时，请先展开简介或滚动到评论区，再点 **Scan again**。也可点 **Paste a build link** 粘贴构筑链接。已在 Maxroll 的构筑可以在 **On Maxroll** 里直接打开。
 - **有漏译时**　展开 **Review untranslated passages**，每行输入序号、空格和译文，保留原文中的数字，再点 **Apply translations**。
@@ -203,23 +203,24 @@ Use **Reveal hidden** before you export. The editor adds protections for Mythics
 
 If you just want the build, you’re done. For macros, open **LightningMod macro generator** on the report or **Open macros** from Gear targets. You can do this without saving to a planner.
 
-1. Pick your variant and hit **Use suggestions**, or click the skills you want. Click again to remove one.
+1. Pick your variant and hit **Use suggestions**, or click the skills you want. Click again to remove one. Some builds show **Use one-key rotation** instead. That one plays while you hold **V**.
 2. Leave **Toggle** on to start and stop combat with **F3** and burst with **V**. To change a key, click **Set keybind** and press it. **Automatic** lets eligible suggestions run when their conditions match. Turn off **Execute Macros** in LightningMod to stop automatic rules.
 3. Expand a group to see its spells and conditions. **Edit** changes a single skill. **Test these conditions** lets you move enemies away or lower your health without changing your code.
 4. Review your settings. **Copy T4M2 code** goes in the LightningMod macro importer. **Copy Discord link** gives friends a preview where they can copy the same code without the extension.
+5. Put every skill in the set on your skill bar. Import with execution off, check the rules, then turn **Execute Macros** back on to play.
 
-**Names in LightningMod** shows the set’s rule names before you import. For example, you might see **Potion <55% (toggle F3)** or **Inferno feed Overpower (hold R)**. A Discord link includes class, stage when recognized, variant number and rules. It leaves out your build title, guide text, planner address and account details. Old links keep their original code. Make a fresh one for the new names.
+**Names in LightningMod** shows the set’s rule names before you import. For example, you might see **Potion <55% (toggle F3)** or **Inferno feed Overpower (hold R)**. A Discord link includes class, stage when recognized, variant number and rules. It leaves out your build title, guide text, planner address and account details. Old links keep their original code. Make a fresh one for the new names. Guide loops from Beta 15 could stop with every skill on cooldown, so their links no longer open. Delete that loop in LightningMod and import a new one.
 
 <details>
 <summary>Keys, timing and the optional Teleport combo</summary>
 
-- **Set keybind** accepts one letter, top-row number or F1–F12 using US keyboard positions. Escape cancels. Some keys are reserved by the browser or system. Check for conflicts in LightningMod.
+- **Set keybind** accepts one letter, top-row number or F1–F12 using US keyboard positions. Escape cancels. Some keys are reserved by the browser or system. Check for conflicts in LightningMod. **E** also opens Diablo IV’s Action Wheel by default.
 - Switching variants keeps separate edits until you close or reload the report. A skill with its own key or activation keeps that choice when you change modes. **Reset this skill** restores its defaults. **Clear** deselects everything.
 - **Read the guide rotation** shows the author’s advice. **How these suggestions work** explains the picks. The generator uses equipped skills. It leaves movement and emergency escapes under your control by default.
 - Delays are editable estimates in milliseconds. [LightningMod handles each rule separately](https://www.d4hud.com/help/enus/topics/Macros.htm). Sharing a key doesn’t guarantee cast order or simultaneous casts. Enemy weight adds up across a group. Resource checks use a percentage of your maximum.
 - **Potion** starts off. A potion and low-health defense can both trigger on the same hit. Stun breaks stay manual. Channelled skills only get a click.
 - **Inferno + Teleport** appears only when a matching guide and equipped skills support it. It replaces those two individual rules. Choose Hold, Toggle or Automatic deliberately. Automatic checks for enemies near your hero and can move you repeatedly, including into danger. **Keep separate** restores the original edits. Check how LightningMod handles exactly one Overpower stack.
-- **Guide loop** appears when a guide lists its loop as numbered plain casts, such as “Cast Wolves, immediately followed by Trample”. One rule casts them in order from its own key. It waits for the last line’s skills and skips earlier ones that are on cooldown. After import, check that **Must be ready** is ticked for those last skills only.
+- **One-key rotation** appears when a guide lists its loop as numbered plain casts, such as “Cast Wolves, immediately followed by Trample”, or when a Trample build wears Insatiable Fury. Every skill gets its own rule on one key, **Hold V** by default, so one on cooldown never holds up the rest. With Insatiable Fury, keep the key held between packs: Trample recasts for free for a few seconds after each cast, and stopping puts it on its full cooldown. Trample shows up twice in LightningMod with **Must be ready** unticked on the first. That’s on purpose.
 
 </details>
 
@@ -256,6 +257,18 @@ Each release includes `SHA256SUMS.txt`. On Windows, run `Get-FileHash .\your-dow
 
 ## Patch notes
 
+### [0.1.15 · Beta 16](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.15-beta.16) · December 24, 2026
+
+- Mobalytics builds now copy into Maxroll the way the author made them. Paragon boards sit in the right place, their paths connect and every glyph counts. d4builds paths connect too. **Convert older builds again to fix them.**
+- Gear, charms, seals and set bonuses carry every stat the author picked. The skill bar is in the right order, and notes sit under their own sections instead of one wall of text.
+- Macros for looping builds such as the leap druid no longer stop with everything on cooldown. **Use one-key rotation** gives every skill its own rule on one key, so none of them waits for another. **Delete the Beta 15 loop in LightningMod and import a new one.**
+- With Insatiable Fury, Trample keeps chaining its free recasts for as long as you hold the key, even between packs.
+- The new rotation uses **V** by default. The old **E** also opens Diablo IV’s Action Wheel.
+- The macro preview now reminds you to put every skill on your bar and to turn execution back on after import.
+
+<details>
+<summary>Older release notes (Beta 3 to Beta 15)</summary>
+
 ### [0.1.14 · Beta 15](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.14-beta.15) · December 23, 2026
 
 - Item stats now copy to Maxroll with their real top values. Many used to show as 0. **Convert older builds again to fix them.**
@@ -263,9 +276,6 @@ Each release includes `SHA256SUMS.txt`. On Windows, run `Get-FileHash .\your-dow
 - Tempered stats that name a skill or skill group, such as Mobility Cooldown Reduction, are no longer missed or mixed up.
 - Macro generator: when a guide lists its skill loop as numbered steps, **Use guide loop** plays the steps in order from one key you hold or toggle.
 - The macro generator no longer mistakes praise in a guide for a warning.
-
-<details>
-<summary>Older release notes (Beta 3 to Beta 14)</summary>
 
 ### [0.1.13 · Beta 14](https://github.com/SauzzeFeX/infinitybuilds-downloads/releases/tag/v0.1.13-beta.14) · December 22, 2026
 
