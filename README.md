@@ -110,7 +110,7 @@ Moved to the [full guide](GUIDE.md#lightningmod-macros). The converter never run
 
 ## Is it safe?
 
-- It reads the build on the page you have open. It never sees your passwords or cookies.
+- It reads the build you pick, from its page or by asking the site that page is on. It never sees your passwords or cookies.
 - Nothing is sent to me. A build goes to Maxroll only when you click Save, or Convert in the sidebar if you turned on saving straight away. [Privacy policy](https://sauzzefex.github.io/infinitybuilds-downloads/privacy.html)
 - Claude is off unless you add your own key and turn it on for a build. [How that works](GUIDE.md#if-you-want-to-use-claude)
 - Every release has a `SHA256SUMS.txt`. In PowerShell, `Get-FileHash .\your-download.zip` should match its line.
